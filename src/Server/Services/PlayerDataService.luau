@@ -231,7 +231,7 @@ local function loadProfile(player: Player)
 	if profile then
 		migrateProfile(profile.Data)
 		profile:Reconcile()
-		-- Reset vital stats to max on each join so players don't spawn starving
+		-- Vital stats reset to max on each join so players do not spawn starving
 		profile.Data.Survival.MaxHealth = RunConfig.StartingHealth
 		profile.Data.Survival.MaxHunger = RunConfig.StartingHunger
 		profile.Data.Survival.Hunger = profile.Data.Survival.MaxHunger
