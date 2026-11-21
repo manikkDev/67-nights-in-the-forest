@@ -273,7 +273,7 @@ local function grantLoot(player: Player, tier: string): { [string]: number }
 	local lootTable = LOOT_TABLES[tier]
 	local granted = {}
 
-	-- Tool grant (e.g. Spear from cave chests).
+	-- Tool grants (e.g. the Spear from cave chests).
 	if lootTable.tool and combatService then
 		local template = combatService:GetSpearTemplate()
 		if template and lootTable.tool == "Spear" then
