@@ -53,7 +53,7 @@ local GOLD_CHEST_COUNT = 2
 -- Landmarks that receive a nearby chest
 local LANDMARK_NAMES = { "cabin", "Hunters Lodge", "Tower", "Treehouse", "Crashed Plane", "modern-house" }
 
--- Chest open sound (wooden chest open/close SFX from Creator Store).
+-- Chest open sound — wooden chest SFX from the Creator Store.
 local CHEST_OPEN_SOUND_ID = AssetCatalog.Audio.ChestOpen
 
 local LOOT_TABLES = {
