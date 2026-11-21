@@ -98,7 +98,7 @@ local function spawnScrapItem(junkId: string, placement: CFrame): Model?
 		return nil
 	end
 
-	-- Calculate bottom offset so the item sits ON the ground, not floating
+	-- Compute the bottom offset so the item sits on the ground, not floating
 	local bboxCFrame, bboxSize = model:GetBoundingBox()
 	local modelBottomY = bboxCFrame.Position.Y - bboxSize.Y * 0.5
 	local pivotY = model:GetPivot().Position.Y
