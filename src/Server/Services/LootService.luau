@@ -45,7 +45,7 @@ local LootService = Knit.CreateService({
 })
 
 -- | Configuration | --
--- Chest interaction rules and placement counts
+-- Chest interaction rules plus placement counts
 local OPEN_RANGE = 12
 local OPEN_COOLDOWN = 0.5
 local BASIC_CHEST_COUNT = 6
