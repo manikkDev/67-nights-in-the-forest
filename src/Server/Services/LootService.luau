@@ -380,7 +380,7 @@ local function openChest(player: Player, chest: Model)
 	spawnChestVFX(chestPosition)
 	playChestSound(chestPosition)
 
-	-- Fire only to the opener.
+	-- Fire the signal only to the opener.
 	LootService.Client.ChestOpened:Fire(player, chestPosition, tier, granted, player.UserId)
 end
 
