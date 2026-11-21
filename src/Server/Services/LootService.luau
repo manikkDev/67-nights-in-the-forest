@@ -285,7 +285,7 @@ local function grantLoot(player: Player, tier: string): { [string]: number }
 		end
 	end
 
-	-- Guaranteed resource (landmark chests only).
+	-- Guaranteed resource grant for landmark chests.
 	if lootTable.guaranteed then
 		local guaranteed = lootTable.guaranteed
 		local guaranteedAmount = randomGenerator:NextInteger(guaranteed.min, guaranteed.max)
