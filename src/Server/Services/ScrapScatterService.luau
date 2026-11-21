@@ -55,7 +55,7 @@ local worldService: any = nil
 local inventoryService: any = nil
 local worldProgressionService: any = nil
 local campfireService: any = nil
--- Scrap scatter registry plus the campfire level each pile was last placed for
+-- Scrap scatter registry plus the campfire level each pile was last placed at
 local scatteredItems: { Model } = {}
 local scatteredPositions: { Vector3 } = {}
 local lastScatteredLevel = 1
