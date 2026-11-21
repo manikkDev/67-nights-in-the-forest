@@ -203,7 +203,7 @@ local function createMapBoard()
 	end
 	mapBoard = board
 
-	-- SurfaceGui on the board back face (opposite side from the prompt)
+	-- SurfaceGui lives on the board back face, opposite the prompt
 	local surfaceGui = Instance.new("SurfaceGui")
 	surfaceGui.Name = "BoardGui"
 	surfaceGui.Face = Enum.NormalId.Back
