@@ -59,7 +59,7 @@ local RunStateService = Knit.CreateService({
 -- -> Ended (then back to Lobby for the next run).
 export type RunPhase = "Lobby" | "Starting" | "Active" | "Ending" | "Ended"
 
--- Server-side run lifecycle signals for other services.
+-- Run lifecycle signals consumed by other services.
 RunStateService.PhaseChanged = Signal.new()  -- (phase, data)
 RunStateService.RunStarted = Signal.new()    -- (runId)
 RunStateService.RunEnding = Signal.new()     -- (reason, data)
