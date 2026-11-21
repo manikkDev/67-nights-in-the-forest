@@ -189,7 +189,7 @@ local function createMapBoard()
 
 		boardModel.Parent = boardsFolder
 	else
-		-- Clear any dynamic children from a previous run (SurfaceGui, prompts, etc.)
+		-- Clear dynamic children left by a previous run (SurfaceGui, prompts)
 		for _, child in ipairs(boardModel:GetChildren()) do
 			if child.Name == "BoardGui" or child:IsA("ProximityPrompt") then
 				child:Destroy()
