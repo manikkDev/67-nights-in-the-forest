@@ -121,7 +121,7 @@ local function createMapBoard()
 		return
 	end
 
-	-- Use a persistent Workspace folder so the board survives runs and
+	-- Use a persistent Workspace folder so the board survives runs
 	-- remains visible/editable in Studio.
 	local boardsFolder = workspace:FindFirstChild("Boards")
 	if not boardsFolder then
