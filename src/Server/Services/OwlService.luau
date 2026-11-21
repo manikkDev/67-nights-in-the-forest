@@ -95,7 +95,7 @@ local DETECTION_DECAY_RATE = 0.4
 local WOLF_SUMMON_CHANCE = 0.3
 local WOLF_SUMMON_DISTANCE = 35
 
--- Fallback anims if the model ships none of its own
+-- Fallback animations used when the model ships none of its own
 local DEFAULT_R15_WALK_ID = "rbxassetid://913402848"
 local DEFAULT_R15_IDLE_ID = "rbxassetid://507766388"
 
