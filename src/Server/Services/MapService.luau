@@ -130,7 +130,7 @@ local function createMapBoard()
 		boardsFolder.Parent = workspace
 	end
 
-	-- Reuse an existing board model if the user placed one in Studio.
+	-- Reuse the board model if one was placed in Studio.
 	local boardModel = boardsFolder:FindFirstChild("MapBoard") :: Model?
 	local boardCFrame
 	if boardModel then
