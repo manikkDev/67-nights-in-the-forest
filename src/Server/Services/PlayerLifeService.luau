@@ -87,7 +87,7 @@ type BodyDrag = {
 	lastUpdate: number,
 }
 
--- Replaced joints + collidability snapshot so ragdoll can be undone.
+-- Replaced joints and collidability snapshot so the ragdoll can be undone.
 type RagdollData = {
 	character: Model,
 	motors: { Motor6D },
