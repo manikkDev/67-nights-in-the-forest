@@ -75,7 +75,7 @@ local MIN_STUN_DURATION = 1
 local STUN_RESISTANCE_RECOVERY_TIME = 45
 local RETREAT_HOLD_TIME = 3
 
--- Spawn gating: owl starts appearing on night 10 with a 35% chance
+-- Spawn gating — the owl starts appearing on night 10 at a 35% chance
 local OWL_START_DAY = 10
 local OWL_SPAWN_CHANCE = 0.35
 -- Perch/fly movement
