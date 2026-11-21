@@ -355,7 +355,7 @@ local function openChest(player: Player, chest: Model)
 	end
 	cooldowns[player] = now
 
-	-- Mark as opened.
+	-- Mark the chest as opened.
 	if isCaveChest then
 		openedCaveChests[player][chestId] = true
 	else
