@@ -312,7 +312,7 @@ function MapService:KnitStart()
 		mapData = {}
 	end)
 
-	-- Re-collect data when campfire level changes (access radius grows)
+	-- Re-collect map data whenever the campfire level changes
 	if campfireService then
 		campfireService.LevelChangedServer:Connect(function(_level)
 			collectMapData()
