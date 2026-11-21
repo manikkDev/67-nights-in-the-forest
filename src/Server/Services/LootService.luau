@@ -85,7 +85,7 @@ local LOOT_TABLES = {
 	},
 }
 
--- Cave chest placement config: which cave gets which chest tier.
+-- Cave chest placement config — which cave gets which chest tier.
 local CAVE_CHESTS = {
 	{ caveId = "Dino", tier = "CaveDino", displayName = "Dino Cave Chest" },
 }
