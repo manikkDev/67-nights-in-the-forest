@@ -295,7 +295,7 @@ local function grantLoot(player: Player, tier: string): { [string]: number }
 		end
 	end
 
-	-- Weighted extra.
+	-- Weighted extra roll.
 	if lootTable.extras then
 		local extra = chooseWeighted(lootTable.extras)
 		local extraAmount = randomGenerator:NextInteger(extra.min, extra.max)
