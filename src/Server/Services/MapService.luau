@@ -140,7 +140,7 @@ local function createMapBoard()
 		end
 	end
 
-	-- If no existing board, create one at the default campfire-relative position.
+	-- If none exists, create a board at the default campfire-relative position.
 	if not boardModel then
 		boardModel = Instance.new("Model")
 		boardModel.Name = "MapBoard"
