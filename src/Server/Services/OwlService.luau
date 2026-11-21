@@ -86,7 +86,7 @@ local PERCH_LAND_HEIGHT = 60
 local FLY_TWEEN_TIME = 2.5
 local FLY_AWAY_HEIGHT = 200
 
--- Freeze-detection meter: fills while a detected player keeps moving
+-- Freeze-detection meter — fills while a detected player keeps moving
 local DETECTION_RANGE = 60
 local MOVEMENT_THRESHOLD = 2
 local DETECTION_FILL_RATE = 0.8
