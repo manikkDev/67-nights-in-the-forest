@@ -76,7 +76,7 @@ local LOOT_TABLES = {
 			{ resource = "Scrap", min = 2, max = 4, weight = 15 },
 		},
 	},
-	-- Cave chests: per-player, can grant Tools + guaranteed Bandage.
+	-- Cave chests are per-player and can grant Tools plus a guaranteed Bandage.
 	CaveDino = {
 		tool = "Spear",
 		extras = {
