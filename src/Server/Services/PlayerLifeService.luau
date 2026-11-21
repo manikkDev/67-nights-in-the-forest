@@ -64,7 +64,7 @@ PlayerLifeService.PlayerDowned = Signal.new()      -- (player, source)
 PlayerLifeService.PlayerRevived = Signal.new()     -- (reviver, target)
 PlayerLifeService.PlayerEliminated = Signal.new()  -- (player)
 
--- Per-player life state: Lobby until spawn, Alive -> Downed (bleed-out
+-- Per-player life state — Lobby until spawn, then Alive to Downed (bleed-out
 -- timer, revivable) -> Eliminated (spectate only).
 export type LifeState = "Lobby" | "Alive" | "Downed" | "Eliminated"
 
