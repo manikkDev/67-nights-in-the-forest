@@ -354,7 +354,7 @@ local function flyTo(targetCFrame: CFrame, duration: number, callback: (() -> ()
 		return
 	end
 
-	-- Clean up any previous flight
+	-- Clean up the previous flight
 	if owl.flyHeartbeat then
 		owl.flyHeartbeat:Disconnect()
 		owl.flyHeartbeat = nil
