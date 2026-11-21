@@ -91,7 +91,7 @@ local DETECTION_RANGE = 60
 local MOVEMENT_THRESHOLD = 2
 local DETECTION_FILL_RATE = 0.8
 local DETECTION_DECAY_RATE = 0.4
--- Wolf summon triggered when the meter fills
+-- Wolf summon fires once the meter fills
 local WOLF_SUMMON_CHANCE = 0.3
 local WOLF_SUMMON_DISTANCE = 35
 
