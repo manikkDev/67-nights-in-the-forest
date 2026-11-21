@@ -62,7 +62,7 @@ local OwlService = Knit.CreateService({
 local NPC_SOURCE_PATH = ServerStorage.Assets["Assets Npcs"]
 local OWL_MODEL_NAME = "Owl"
 local DORMANT_HOLDING_POSITION = Vector3.new(0, -500, 0) -- park dormant owls below the map
--- Hunt behaviour tuning
+-- Hunt behaviour tuning constants
 local DECISION_INTERVAL = 0.15
 local CONTACT_RANGE = 5
 local CONTACT_COOLDOWN = 1.0
