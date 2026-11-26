@@ -241,7 +241,7 @@ local function findGroundCFrame(map: Model): CFrame
 		end
 	end
 
-	-- Strategy 2: raycast from above the map pivot
+	-- Strategy 2 — raycast from above the map pivot
 	local pivot = map:GetPivot()
 	local origin = CFrame.new(pivot.Position.X, GROUND_RAY_HEIGHT, pivot.Position.Z)
 	local rayParams = RaycastParams.new()
