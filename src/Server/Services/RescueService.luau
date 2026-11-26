@@ -67,7 +67,7 @@ local TENT_COLORS = {
 	Color3.fromRGB(225, 190, 55),
 	Color3.fromRGB(135, 75, 160),
 }
--- Carry rules for transporting a kid back to camp
+-- Carry rules for hauling a kid back to camp
 local PICKUP_RANGE = 10
 local DROP_COOLDOWN = 0.35
 local CARRY_WALK_SPEED = 10
