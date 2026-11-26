@@ -59,7 +59,7 @@ local RescueService = Knit.CreateService({
 })
 
 -- | Configuration | --
--- Rescue ordering + per-kid tent colors (Dino, Kraken, Squid, Koala)
+-- Rescue ordering plus per-kid tent colors (Dino, Kraken, Squid, Koala)
 local CAVE_ORDER = { "Dino", "Kraken", "Squid", "Koala" }
 local TENT_COLORS = {
 	Color3.fromRGB(185, 55, 50),
