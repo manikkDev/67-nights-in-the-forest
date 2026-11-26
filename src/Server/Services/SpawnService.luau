@@ -49,7 +49,7 @@ local SpawnService = Knit.CreateService({
 SpawnService.PlayerSpawned = Signal.new()
 
 -- | Configuration | --
--- Players land in a ring around the campfire anchor
+-- Players land in a ring around the campfire anchor point
 local SPAWN_RADIUS = 12
 local SPAWN_HEIGHT = 5
 -- Teleporter-pad touch debounce and character-load timeout
