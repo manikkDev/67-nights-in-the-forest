@@ -331,7 +331,7 @@ end
     @returns  Model?
 ]]
 local function placeBonfire(map: Model, ground: CFrame): Model?
-	-- Reuse an existing Bonfire if one was pre-placed in the map at edit time
+	-- Reuse a pre-placed Bonfire from the map when one exists
 	local existing = map:FindFirstChild("Bonfire")
 	if existing and existing:IsA("Model") then
 		-- Position it at ground level (in case the map was moved)
