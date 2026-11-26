@@ -42,7 +42,7 @@ local SessionRoutingService = Knit.CreateService({
 	Client = {},
 })
 
--- Server-side routing signals for other services.
+-- Server-side routing signals consumed by other services.
 SessionRoutingService.LocalPartyReady = Signal.new()       -- (livePlayers, metadata)
 SessionRoutingService.DestinationReady = Signal.new()      -- (participants, destinationMetadata)
 SessionRoutingService.PartyTeleportFailed = Signal.new()   -- (partyId, players, reason)
