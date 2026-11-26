@@ -383,7 +383,7 @@ function SpawnService:KnitStart()
 			task.spawn(autoSpawnPlayer, player)
 		end)
 	elseif workspace:FindFirstChild("lobby-map") ~= nil then
-		-- Single-place build: the lobby map lives in the same place as the
+		-- Single-place build — the lobby map lives in the same place as the
 		-- run map, so spawn newcomers at the Lobby SpawnLocation wherever a
 		-- lobby-map exists (production start place and Studio alike).
 		--[[
