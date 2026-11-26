@@ -334,7 +334,7 @@ local function placeBonfire(map: Model, ground: CFrame): Model?
 	-- Reuse a pre-placed Bonfire from the map when one exists
 	local existing = map:FindFirstChild("Bonfire")
 	if existing and existing:IsA("Model") then
-		-- Position it at ground level (in case the map was moved)
+		-- Position it at ground level in case the map moved
 		local scaledPivot = existing:GetPivot()
 		local minY = math.huge
 		for _, desc in ipairs(existing:GetDescendants()) do
