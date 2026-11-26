@@ -233,7 +233,7 @@ end
     @returns  CFrame       -- ground-level CFrame at map centre
 ]]
 local function findGroundCFrame(map: Model): CFrame
-	-- Strategy 1: find the ground baseplate by name
+	-- Strategy 1 — find the ground baseplate by name
 	for _, desc in ipairs(map:GetDescendants()) do
 		if desc:IsA("BasePart") and desc.Name == "Земля" then
 			local topY = desc.Position.Y + desc.Size.Y / 2
