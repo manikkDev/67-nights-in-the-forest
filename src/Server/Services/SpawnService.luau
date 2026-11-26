@@ -61,7 +61,7 @@ local CHARACTER_TIMEOUT = 12
 local worldService: any = nil
 local matchFlowService: any = nil
 local runStateService: any = nil
--- Spawn bookkeeping: completed players, in-flight loads, pad touch debounces
+-- Spawn bookkeeping — completed players, in-flight loads, pad debounces
 local spawnedPlayers: { [Player]: boolean } = {}
 local spawningPlayers: { [Player]: boolean } = {}
 local touchCooldowns: { [Player]: number } = {}
