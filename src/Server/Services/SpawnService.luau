@@ -52,7 +52,7 @@ SpawnService.PlayerSpawned = Signal.new()
 -- Players land in a ring around the campfire anchor point
 local SPAWN_RADIUS = 12
 local SPAWN_HEIGHT = 5
--- Teleporter-pad touch debounce and character-load timeout
+-- Teleporter-pad touch debounce plus character-load timeout
 local TOUCH_COOLDOWN = 1
 local CHARACTER_TIMEOUT = 12
 
