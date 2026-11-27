@@ -527,7 +527,7 @@ local function unlockForLevel(campfireLevel: number)
 			})
 		end
 	end
-	-- Always broadcast the latest poster state so any open map UI refreshes
+	-- Always broadcast the latest poster state so open map UIs refresh
 	-- immediately, even if no cave changed this tick (covers late joiners).
 	if anyUnlocked then
 		updatePosterStates()
