@@ -551,7 +551,7 @@ function WorldService:CreateOuterWall()
 		makeWall(Vector3.new(thickness, height, segLenZ + 4), Vector3.new(minX - thickness * 0.5, wallY, cz2))
 		makeWall(Vector3.new(thickness, height, segLenZ + 4), Vector3.new(maxX + thickness * 0.5, wallY, cz2))
 	end
-	-- Corner caps (seal all 4 corners)
+	-- Corner caps seal all four corners
 	local cap = Vector3.new(thickness + 4, height, thickness + 4)
 	for _, corner in ipairs({
 		Vector3.new(minX - thickness * 0.5, wallY, minZ - thickness * 0.5),
