@@ -475,7 +475,7 @@ function WorldService:CreateOuterWall()
 	if not baseMap or not groundPart then
 		return
 	end
-	-- Remove any previously-built outer wall (e.g. on hot-reload)
+	-- Remove any previously built outer wall (e.g. on hot-reload)
 	local existing = baseMap:FindFirstChild("OuterWallStatic")
 	if existing then existing:Destroy() end
 
