@@ -197,7 +197,7 @@ local function createCaveModel(definition, center: Vector3): (Model, Part)
 	floor.Parent = cave
 	cave.PrimaryPart = floor
 
-	-- Walls: increased height from 12 to 22 studs for a proper enclosed cave.
+	-- Walls run 22 studs tall so the cave reads as fully enclosed.
 	-- Offsets use half-height (11) so walls sit on top of the floor.
 	local wallData = {
 		{ Vector3.new(34, 22, 2),  Vector3.new(0,   11, -15) }, -- back wall
