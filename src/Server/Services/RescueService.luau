@@ -558,7 +558,7 @@ local function spawnKey(record)
 	key.PrimaryPart = part
 	key.Parent = cavesFolder
 
-	-- Place the key on the ground in front of the cave entrance (outside, not inside/hovering).
+	-- Place the key on the ground in front of the cave entrance, outside the gate.
 	-- The gate sits at local Z+14 in cave space. We place the key at Z+22 (well outside the gate).
 	-- Use worldService ground Y so the key rests on the terrain surface, not floating.
 	local groundY = worldService and worldService:GetGroundY() or record.center.Y
