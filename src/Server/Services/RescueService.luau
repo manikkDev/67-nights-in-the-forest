@@ -151,7 +151,7 @@ local function groundPosition(position: Vector3): Vector3
 	if gy then
 		return Vector3.new(position.X, gy, position.Z)
 	end
-	-- Fallback: raycast against only the ground baseplate, not trees/houses.
+	-- Fallback — raycast only the ground baseplate, skipping trees and houses.
 	local baseMap = worldService and worldService:GetBaseMap()
 	if not baseMap then
 		return position
