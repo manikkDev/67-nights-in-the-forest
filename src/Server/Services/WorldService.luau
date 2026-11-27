@@ -363,7 +363,7 @@ local function placeBonfire(map: Model, ground: CFrame): Model?
 			end
 		end
 
-		-- Create a large, nearly-invisible anchor so campfire prompts have a
+		-- Create a large nearly-invisible anchor so campfire prompts have a
 		-- properly-sized BasePart parent (the tiny Fire part is too small).
 		local firePart = existing:FindFirstChild("Fire")
 		if firePart and firePart:IsA("BasePart") and not existing:FindFirstChild("PromptAnchor") then
@@ -422,7 +422,7 @@ local function placeBonfire(map: Model, ground: CFrame): Model?
 		end
 	end
 
-	-- Create a large, nearly-invisible anchor so campfire prompts have a
+	-- Create a large nearly-invisible anchor so campfire prompts have a
 	-- properly-sized BasePart parent (the tiny Fire part is too small).
 	local firePart = clone:FindFirstChild("Fire")
 	if firePart and firePart:IsA("BasePart") and not clone:FindFirstChild("PromptAnchor") then
