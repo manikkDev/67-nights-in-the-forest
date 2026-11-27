@@ -393,7 +393,7 @@ local function clearCaveObstacles(cframe: CFrame, footprint: Vector3)
 		if toRemove == cavesFolder or toRemove == tentsFolder or toRemove == runtimeFolder then
 			continue
 		end
-		-- Skip if it's another cave model
+		-- Skip other cave models
 		if toRemove:IsA("Model") and toRemove:GetAttribute("CaveId") then
 			continue
 		end
