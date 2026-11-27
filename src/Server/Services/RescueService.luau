@@ -381,7 +381,7 @@ local function clearCaveObstacles(cframe: CFrame, footprint: Vector3)
 			end
 			ancestor = ancestor.Parent
 		end
-		-- Never remove the ground
+		-- Never remove the ground part
 		if toRemove:IsA("BasePart") and (toRemove.Name == "Земля" or toRemove.Name == "Ground") then
 			continue
 		end
