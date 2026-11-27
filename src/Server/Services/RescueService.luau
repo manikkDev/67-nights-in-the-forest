@@ -465,7 +465,7 @@ local function buildCaves()
 		local cave, gate = createCaveModel(definition, center)
 		cave.Parent = cavesFolder
 		cave:PivotTo(caveCFrame * CFrame.new(0, 0.5, 0))
-		-- Clear obstacles again AFTER placing the cave (the cave itself is now in cavesFolder, which is excluded)
+		-- Clear obstacles again after placing the cave — the cave now sits in cavesFolder which is excluded
 		clearCaveObstacles(
 			caveCFrame * CFrame.new(0, WorldProgressionConfig.Placement.CaveFootprint.Y * 0.5, 0),
 			WorldProgressionConfig.Placement.CaveFootprint
