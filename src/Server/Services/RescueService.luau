@@ -156,7 +156,7 @@ local function groundPosition(position: Vector3): Vector3
 	if not baseMap then
 		return position
 	end
-	-- Find the ground part specifically to raycast against.
+	-- Find the ground part specifically for the raycast.
 	local groundPart: BasePart? = nil
 	for _, desc in ipairs(baseMap:GetDescendants()) do
 		if desc:IsA("BasePart") and desc.Name == "Земля" then
