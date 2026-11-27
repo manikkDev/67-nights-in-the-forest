@@ -356,7 +356,7 @@ local function placeBonfire(map: Model, ground: CFrame): Model?
 			pointLight.Parent = lightPart
 		end
 
-		-- Ensure all parts are anchored
+		-- Anchor every part
 		for _, desc in ipairs(existing:GetDescendants()) do
 			if desc:IsA("BasePart") then
 				desc.Anchored = true
