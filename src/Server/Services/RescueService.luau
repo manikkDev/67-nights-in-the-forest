@@ -217,7 +217,7 @@ local function createCaveModel(definition, center: Vector3): (Model, Part)
 		wall.Parent = cave
 	end
 
-	-- Roof: sits flat on top of 22-stud walls (Y = 22 + 0.5 for half-thickness = 22.5 above floor bottom)
+	-- Roof sits flat on the 22-stud walls at Y = 22.5 above the floor bottom
 	local roof = Instance.new("Part")
 	roof.Name = "CaveRoof"
 	roof.Size = Vector3.new(34, 1, 32)
