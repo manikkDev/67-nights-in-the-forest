@@ -608,7 +608,7 @@ function WorldService:KnitStart()
 			groundPart = groundPartInstance
 			ensureExpandedGround(baseMap, groundPartInstance)
 		end
-		-- Map is pre-populated in edit mode (structures, trees, ground all
+		-- The map is pre-populated in edit mode (structures, trees, ground all
 		-- permanently placed). Only create campfire/bonfire at runtime:
 		local ground = findGroundCFrame(baseMap)
 		campfire = createCampfire(baseMap, ground)
