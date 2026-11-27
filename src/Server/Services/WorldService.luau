@@ -522,7 +522,7 @@ function WorldService:CreateOuterWall()
 		part.Size = size
 		part.CFrame = CFrame.new(position)
 		part.Parent = folder
-		-- Neon top trim so the wall is visible day and night
+		-- Neon top trim keeps the wall visible day and night
 		local trim = Instance.new("Part")
 		trim.Anchored = true
 		trim.CanCollide = false
