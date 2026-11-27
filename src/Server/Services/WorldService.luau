@@ -544,7 +544,7 @@ function WorldService:CreateOuterWall()
 		makeWall(Vector3.new(segLenX + 4, height, thickness), Vector3.new(cx2, wallY, minZ - thickness * 0.5))
 		makeWall(Vector3.new(segLenX + 4, height, thickness), Vector3.new(cx2, wallY, maxZ + thickness * 0.5))
 	end
-	-- West wall (min X) and East wall (max X) — run along Z
+	-- West wall (min X) and east wall (max X) run along Z
 	local segLenZ = spanZ / segPerSide
 	for i = 0, segPerSide - 1 do
 		local cz2 = minZ + (i + 0.5) * segLenZ
