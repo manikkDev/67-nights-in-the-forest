@@ -614,7 +614,7 @@ function WorldService:KnitStart()
 		campfire = createCampfire(baseMap, ground)
 		bonfire = placeBonfire(baseMap, ground)
 		forestReady = true
-		-- Build the permanent outer wall immediately so the map boundary
+		-- Build the permanent outer wall right away so the map boundary
 		-- is always sealed, regardless of campfire level or RunStarted.
 		self:CreateOuterWall()
 		disableBrokenScripts(baseMap)
