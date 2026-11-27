@@ -569,7 +569,7 @@ local function spawnKey(record)
 		local worldPos = Vector3.new(localOffset.X, groundY + 1.5, localOffset.Z)
 		keySpawnCFrame = CFrame.new(worldPos)
 	else
-		-- Fallback: place directly in front at a fixed offset
+		-- Fallback — place directly in front at a fixed offset
 		keySpawnCFrame = CFrame.new(record.center + Vector3.new(0, groundY - record.center.Y + 1.5, 22))
 	end
 	key:PivotTo(keySpawnCFrame)
