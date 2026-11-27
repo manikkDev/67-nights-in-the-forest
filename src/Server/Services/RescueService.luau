@@ -560,7 +560,7 @@ local function spawnKey(record)
 
 	-- Place the key on the ground in front of the cave entrance, outside the gate.
 	-- The gate sits at local Z+14; the key goes at Z+22, well outside it.
-	-- Use worldService ground Y so the key rests on the terrain surface, not floating.
+	-- Use the worldService ground Y so the key rests on the terrain, not floating.
 	local groundY = worldService and worldService:GetGroundY() or record.center.Y
 	local keySpawnCFrame: CFrame
 	if record.caveCFrame then
