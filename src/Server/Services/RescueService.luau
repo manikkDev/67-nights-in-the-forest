@@ -365,7 +365,7 @@ local function clearCaveObstacles(cframe: CFrame, footprint: Vector3)
 		table.insert(exclusions, tentsFolder)
 	end
 
-	-- Use a larger footprint for clearing (extra 10 studs on each side)
+	-- Use a larger clearing footprint with 10 extra studs per side
 	local clearFootprint = Vector3.new(footprint.X + 10, footprint.Y + 4, footprint.Z + 10)
 	local overlaps = WorldPlacement.GetFootprintOverlaps(cframe, clearFootprint, exclusions)
 	for _, part in ipairs(overlaps) do
