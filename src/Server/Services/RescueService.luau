@@ -369,7 +369,7 @@ local function clearCaveObstacles(cframe: CFrame, footprint: Vector3)
 	local clearFootprint = Vector3.new(footprint.X + 10, footprint.Y + 4, footprint.Z + 10)
 	local overlaps = WorldPlacement.GetFootprintOverlaps(cframe, clearFootprint, exclusions)
 	for _, part in ipairs(overlaps) do
-		-- Walk up to find the top-level model/folder to remove
+		-- Walk up to the top-level model or folder to remove
 		local toRemove = part
 		local ancestor = part.Parent
 		while ancestor and ancestor.Parent do
