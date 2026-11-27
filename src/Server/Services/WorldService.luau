@@ -537,7 +537,7 @@ function WorldService:CreateOuterWall()
 		trim.Parent = folder
 	end
 
-	-- North wall (min Z) and South wall (max Z) — run along X
+	-- North wall (min Z) and south wall (max Z) run along X
 	local segLenX = spanX / segPerSide
 	for i = 0, segPerSide - 1 do
 		local cx2 = minX + (i + 0.5) * segLenX
