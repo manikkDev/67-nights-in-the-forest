@@ -385,7 +385,7 @@ local function placeBonfire(map: Model, ground: CFrame): Model?
 		return existing
 	end
 
-	-- No pre-placed Bonfire — clone one from Assets Items
+	-- Without a pre-placed Bonfire, clone one from Assets Items
 	local source = ITEMS_PATH:FindFirstChild("Bonfire")
 	if not source then
 		warn("[WorldService] Bonfire model not found in Assets Items")
