@@ -385,7 +385,7 @@ local function clearCaveObstacles(cframe: CFrame, footprint: Vector3)
 		if toRemove:IsA("BasePart") and (toRemove.Name == "Земля" or toRemove.Name == "Ground") then
 			continue
 		end
-		-- Never remove the campfire/bonfire
+		-- Never remove the campfire or bonfire
 		if toRemove.Name == "Bonfire" or toRemove.Name == "Campfire" then
 			continue
 		end
