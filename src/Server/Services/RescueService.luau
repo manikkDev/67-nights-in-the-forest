@@ -455,7 +455,7 @@ local function buildCaves()
 			continue
 		end
 		local center = caveCFrame.Position
-		-- Always clear obstacles (even if overlapCount is 0, the expanded
+		-- Always clear obstacles even when overlapCount is zero since the expanded
 		-- clearing footprint may catch nearby objects)
 		clearCaveObstacles(
 			caveCFrame * CFrame.new(0, WorldProgressionConfig.Placement.CaveFootprint.Y * 0.5, 0),
