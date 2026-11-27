@@ -488,7 +488,7 @@ function WorldService:CreateOuterWall()
 	local segPerSide = 16
 
 	local radius = WorldProgressionConfig.MapRadius  -- 1600
-	-- Use the ground part's actual world centre, NOT the campfire position.
+	-- Use the ground part world centre, not the campfire position.
 	-- The campfire can be slightly off-centre; the ground tile defines the map.
 	local cx = groundPart.Position.X
 	local cz = groundPart.Position.Z
