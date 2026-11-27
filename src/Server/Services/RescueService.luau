@@ -85,7 +85,7 @@ local campfireService: any = nil
 local animalAIService: any = nil
 local playerLifeService: any = nil
 
--- Cave and missing-child registry, in-progress carry tracking, and key ownership per player
+-- Cave and missing-child registry, carry tracking, per-player key ownership
 local caveRecords: { [string]: any } = {}
 local carriedBy: { [Player]: string } = {}
 local keyOwners: { [Player]: { [string]: boolean } } = {}
