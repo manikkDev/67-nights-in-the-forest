@@ -353,7 +353,7 @@ local function clearCaveObstacles(cframe: CFrame, footprint: Vector3)
 	local baseMap = worldService:GetBaseMap()
 	local runtimeFolder = runStateService:GetRuntimeFolder()
 	local exclusions = {}
-	-- Only exclude the ground part and other caves/tents
+	-- Exclude only the ground part and other caves or tents
 	local ground = worldService:GetGroundPart()
 	if ground then
 		table.insert(exclusions, ground)
