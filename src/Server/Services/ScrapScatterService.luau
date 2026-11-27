@@ -107,7 +107,7 @@ local function spawnScrapItem(junkId: string, placement: CFrame): Model?
 		bottomOffset = 0
 	end
 
-	-- Place upright with only yaw rotation — no tilt
+	-- Place upright with yaw rotation only — no tilt
 	local placeY = placement.Position.Y + bottomOffset + 0.5
 	local yaw = (math.random() - 0.5) * math.rad(60) -- random yaw for natural look
 	model:PivotTo(CFrame.new(placement.Position.X, placeY, placement.Position.Z) * CFrame.Angles(0, yaw, 0))
