@@ -227,7 +227,7 @@ local function createCaveModel(definition, center: Vector3): (Model, Part)
 	roof.Color = Color3.fromRGB(48, 45, 43)
 	roof.Parent = cave
 
-	-- Gate: scaled to 18 studs tall to fill the entrance between the 22-stud walls.
+	-- Gate scales to 18 studs to fill the entrance between the walls.
 	local gate = Instance.new("Part")
 	gate.Name = "Gate"
 	gate.Size = Vector3.new(10, 18, 1)
