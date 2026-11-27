@@ -137,7 +137,7 @@ local function scatterForLevel(level: number)
 	local previousRadius = if level > 1 then WorldProgressionConfig.GetAccessRadius(level - 1) else 0
 	local seedBase = WorldPlacement.Hash(runStateService:GetRunId()) + WorldPlacement.Hash("ScrapScatter") + level * 31
 
-	-- Scatter items in the ring between previousRadius and currentRadius
+	-- Scatter items in the ring between the previous and current radii
 	local minDist = previousRadius + 20
 	local maxDist = currentRadius - 30
 	if maxDist <= minDist then
