@@ -316,7 +316,7 @@ local function createChild(definition, caveCFrame: CFrame): Model?
 	styleChildVariant(child, definition)
 	child.Parent = cavesFolder
 	child:PivotTo(caveCFrame * CFrame.new(0, 3, -7))
-	-- Search recursively for HumanoidRootPart (may not be a direct child)
+	-- Search recursively for HumanoidRootPart since it may not be a direct child
 	local rootPart = child:FindFirstChild("HumanoidRootPart")
 	if not rootPart then
 		rootPart = child:FindFirstChildWhichIsA("BasePart", true)
