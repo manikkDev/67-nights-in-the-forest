@@ -389,7 +389,7 @@ local function clearCaveObstacles(cframe: CFrame, footprint: Vector3)
 		if toRemove.Name == "Bonfire" or toRemove.Name == "Campfire" then
 			continue
 		end
-		-- Never remove caves, tents, or the runtime folder itself
+		-- Never remove caves, tents, or the runtime folder
 		if toRemove == cavesFolder or toRemove == tentsFolder or toRemove == runtimeFolder then
 			continue
 		end
