@@ -244,7 +244,7 @@ function GiantTreeService:KnitStart()
 	worldService = Knit.GetService("WorldService")
 
 	runStateService.RunStarted:Connect(function()
-		-- Wait for buildings, facilities, caves, and scattered trees to be placed first
+		-- Wait for buildings, facilities, caves, and scattered trees to be placed
 		task.defer(function()
 			task.wait(0.2)
 			spawnGiantTrees()
