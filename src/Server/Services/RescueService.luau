@@ -728,7 +728,7 @@ local function setupViewportPortrait(viewport: ViewportFrame, model: Model)
 	if radius <= 0 then
 		radius = 3
 	end
-	-- Position camera in front of the model, looking at its center
+	-- Position the camera in front of the model, aimed at its center
 	local distance = radius * 2.8
 	local camera = Instance.new("Camera")
 	camera.CFrame = CFrame.new(Vector3.new(0, size.Y * 0.3, distance), Vector3.new(0, 0, 0))
