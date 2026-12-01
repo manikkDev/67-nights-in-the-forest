@@ -782,7 +782,7 @@ local function createPosterSlot(parent: Instance, index: number, rescueId: strin
 	missingLabel.TextSize = 24
 	missingLabel.Parent = paper
 
-	-- ViewportFrame for the child portrait
+	-- ViewportFrame hosting the child portrait
 	local viewport = Instance.new("ViewportFrame")
 	viewport.Name = "Portrait"
 	viewport.Position = UDim2.fromOffset(10, 38)
