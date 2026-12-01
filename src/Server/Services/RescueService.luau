@@ -639,7 +639,7 @@ local function createPortraitTemplate(rescueId: string): Model?
 	end
 	local model = source:Clone()
 	model.Name = rescueId .. "PortraitTemplate"
-	-- Remove scripts so the template never runs AI on the client or server.
+	-- Strip scripts so the template never runs AI on client or server.
 	for _, desc in ipairs(model:GetDescendants()) do
 		if desc:IsA("BaseScript") or desc:IsA("ModuleScript") then
 			desc:Destroy()
