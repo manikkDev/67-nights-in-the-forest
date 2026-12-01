@@ -177,7 +177,7 @@ local function createMapBoard()
 		rightPost.CFrame = boardCFrame * CFrame.new(7, -3.5, 0)
 		rightPost.Parent = boardModel
 
-		-- Top crossbar
+		-- Top crossbar part
 		local topBar = Instance.new("Part")
 		topBar.Name = "TopBar"
 		topBar.Size = Vector3.new(15, 1, 0.9)
