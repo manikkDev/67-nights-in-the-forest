@@ -205,7 +205,7 @@ local function spawnGiantTrees()
 
 	print(("[GiantTreeService] Spawned %d/%d GiantTrees"):format(spawned, GIANT_TREE_COUNT))
 
-	-- Re-register trees so HarvestService can handle the new GiantTrees
+	-- Re-register the trees so HarvestService picks up the new GiantTrees
 	local harvestService = Knit.GetService("HarvestService")
 	if harvestService and harvestService.RegisterNewTrees then
 		harvestService:RegisterNewTrees()
