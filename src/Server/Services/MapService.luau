@@ -167,7 +167,7 @@ local function createMapBoard()
 		leftPost.CFrame = boardCFrame * CFrame.new(-7, -3.5, 0)
 		leftPost.Parent = boardModel
 
-		-- Right post
+		-- Right post part
 		local rightPost = Instance.new("Part")
 		rightPost.Name = "RightPost"
 		rightPost.Size = Vector3.new(0.8, 16, 0.8)
