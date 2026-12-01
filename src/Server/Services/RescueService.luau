@@ -715,7 +715,7 @@ end
 ]]
 local function setupViewportPortrait(viewport: ViewportFrame, model: Model)
 	viewport:ClearAllChildren()
-	-- Parent model directly to ViewportFrame (more reliable than WorldModel for static portraits)
+	-- Parent the model directly to the ViewportFrame (more reliable than WorldModel)
 	model.Parent = viewport
 
 	-- Reset model to origin and rotate 180° so the front faces the camera
