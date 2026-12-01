@@ -210,7 +210,7 @@ local function createMapBoard()
 	surfaceGui.CanvasSize = Vector2.new(1024, 660)
 	surfaceGui.Parent = board
 
-	-- Title label
+	-- Title label widget
 	local titleLabel = Instance.new("TextLabel")
 	titleLabel.Name = "Title"
 	titleLabel.Position = UDim2.fromOffset(0, 8)
