@@ -246,7 +246,7 @@ local function createMapBoard()
 	prompt.Parent = board
 	prompt.Triggered:Connect(function(player)
 		if not craftingService or not craftingService:HasUnlock("Map") then
-			-- Show a hint via the signal with a "locked" payload
+			-- Show a hint through the signal with a "locked" payload
 			MapService.Client.MapOpened:Fire(player, { locked = true })
 			return
 		end
