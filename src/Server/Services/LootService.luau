@@ -375,7 +375,7 @@ local function openChest(player: Player, chest: Model)
 	local granted = grantLoot(player, tier)
 	local chestPosition = chest:GetPivot().Position
 
-	-- VFX + sound + animation.
+	-- VFX, sound, and animation.
 	animateChestOpen(chest)
 	spawnChestVFX(chestPosition)
 	playChestSound(chestPosition)
