@@ -813,7 +813,7 @@ local function createPosterSlot(parent: Instance, index: number, rescueId: strin
 	questionLabel.TextSize = 24
 	questionLabel.Parent = blackOverlay
 
-	-- Name label at bottom
+	-- Name label pinned at the bottom
 	local nameLabel = Instance.new("TextLabel")
 	nameLabel.Name = "NameLabel"
 	nameLabel.Position = UDim2.fromOffset(0, slotHeight - 38)
