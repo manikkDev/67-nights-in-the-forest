@@ -224,7 +224,7 @@ local function createMapBoard()
 	titleLabel.TextSize = 38
 	titleLabel.Parent = surfaceGui
 
-	-- Subtitle / hint
+	-- Subtitle and hint label
 	local subtitleLabel = Instance.new("TextLabel")
 	subtitleLabel.Name = "Subtitle"
 	subtitleLabel.Position = UDim2.new(0, 0, 1, -40)
