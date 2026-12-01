@@ -648,7 +648,7 @@ local function createPortraitTemplate(rescueId: string): Model?
 			desc.CanCollide = false
 		end
 	end
-	-- Apply variant styling (hat, color tint).
+	-- Apply variant styling — hat and color tint.
 	styleChildVariant(model, definition)
 	-- Parent to the shared folder so clients can replicate it.
 	local folder = portraitFolder
