@@ -548,7 +548,7 @@ local function findJunkFolder(): Instance?
 		end
 	end
 
-	-- If no dedicated folder, try the Assets Items folder directly
+	-- When no dedicated folder exists, try Assets Items directly
 	local itemsPath = assets:FindFirstChild(Constants.ITEMS_PATH)
 	if itemsPath then
 		junkFolderCache = itemsPath
