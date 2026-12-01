@@ -566,7 +566,7 @@ end
     @returns  Model?
 ]]
 local function findJunkModel(folder: Instance, names: { string }): Instance?
-	-- Build a case-insensitive lookup of all children
+	-- Build a case-insensitive lookup over all children.
 	local byLowerName: { [string]: Instance } = {}
 	for _, child in ipairs(folder:GetChildren()) do
 		byLowerName[child.Name:lower()] = child
