@@ -718,7 +718,7 @@ local function setupViewportPortrait(viewport: ViewportFrame, model: Model)
 	-- Parent the model directly to the ViewportFrame (more reliable than WorldModel)
 	model.Parent = viewport
 
-	-- Reset model to origin and rotate 180° so the front faces the camera
+	-- Reset the model to origin and rotate 180 degrees so the front faces the camera
 	-- (which is positioned at +Z looking toward origin).
 	model:PivotTo(CFrame.new(0, 0, 0) * CFrame.Angles(0, math.rad(180), 0))
 
