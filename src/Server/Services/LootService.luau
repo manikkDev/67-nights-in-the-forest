@@ -327,7 +327,7 @@ local function openChest(player: Player, chest: Model)
 		return
 	end
 
-	-- Per-player open check for cave chests; global for landmark chests.
+	-- Per-player check for cave chests; global for landmark chests.
 	if isCaveChest then
 		openedCaveChests[player] = openedCaveChests[player] or {}
 		if openedCaveChests[player][chestId] then
