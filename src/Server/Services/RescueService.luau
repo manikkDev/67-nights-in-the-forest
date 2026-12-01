@@ -722,7 +722,7 @@ local function setupViewportPortrait(viewport: ViewportFrame, model: Model)
 	-- (which is positioned at +Z looking toward origin).
 	model:PivotTo(CFrame.new(0, 0, 0) * CFrame.Angles(0, math.rad(180), 0))
 
-	-- Compute bounding box to frame the camera properly
+	-- Compute the bounding box to frame the camera properly
 	local size = model:GetExtentsSize()
 	local radius = math.max(size.X, size.Y, size.Z) / 2
 	if radius <= 0 then
