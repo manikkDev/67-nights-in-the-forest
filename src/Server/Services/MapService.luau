@@ -157,7 +157,7 @@ local function createMapBoard()
 		board.Parent = boardModel
 		boardModel.PrimaryPart = board
 
-		-- Left post
+		-- Left post part
 		local leftPost = Instance.new("Part")
 		leftPost.Name = "LeftPost"
 		leftPost.Size = Vector3.new(0.8, 16, 0.8)
