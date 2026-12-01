@@ -126,7 +126,7 @@ local playerDataService: any = nil
 local worldService: any = nil
 local spawnService: any = nil
 local playerLifeService: any = nil
--- Template cache for tools and models cloned when players pick items up
+-- Template cache for tools and models cloned on player pickup
 local bagTemplate: Tool? = nil
 local flashlightTemplate: Tool? = nil
 local mushroomSource: Model? = nil
