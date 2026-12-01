@@ -478,7 +478,7 @@ local function spawnCaveChests()
 		end
 
 		-- Place inside the cave — right side, toward the back, on the floor.
-		-- Cave floor top is at center.Y + 0.5 (1-stud-thick floor at center.Y).
+		-- The cave floor top sits at center.Y + 0.5 on the 1-stud floor.
 		-- basic-chest native size is ~3.36 x 2.60 x 1.77, half-height ~1.3.
 		local chestHeight = 2.6
 		local floorTop = center.Y + 1.0
