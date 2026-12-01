@@ -675,7 +675,7 @@ local function createPortraitModel(rescueId: string): Model?
 		model.Name = "Portrait_" .. rescueId
 		return model
 	end
-	-- Fallback: build a one-off template if the shared folder is missing.
+	-- Fallback — build a one-off template when the shared folder is missing.
 	local definition = RescueConfig[rescueId]
 	if not definition then
 		warn("[RescueService] createPortraitModel: no definition for", rescueId)
