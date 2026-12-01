@@ -752,7 +752,7 @@ local function createPosterSlot(parent: Instance, index: number, rescueId: strin
 	local gap = 20
 	local startX = 16 + (index - 1) * (slotWidth + gap)
 
-	-- White paper background
+	-- White paper-style background
 	local paper = Instance.new("Frame")
 	paper.Name = rescueId .. "Poster"
 	paper.Position = UDim2.fromOffset(startX, 0)
