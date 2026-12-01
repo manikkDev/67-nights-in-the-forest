@@ -238,7 +238,7 @@ local function createMapBoard()
 	subtitleLabel.TextSize = 18
 	subtitleLabel.Parent = surfaceGui
 
-	-- ProximityPrompt
+	-- ProximityPrompt on the board
 	local prompt = Instance.new("ProximityPrompt")
 	prompt.ActionText = "View Map"
 	prompt.ObjectText = "Map Board"
