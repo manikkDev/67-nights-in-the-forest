@@ -200,7 +200,7 @@ local function checkRespawn()
 		return
 	end
 
-	-- Remove collected items from tracking
+	-- Remove collected items from the tracker
 	local stillAlive = {}
 	for _, item in ipairs(scatteredItems) do
 		if item and item.Parent then
