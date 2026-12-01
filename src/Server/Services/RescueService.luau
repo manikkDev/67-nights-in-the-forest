@@ -790,7 +790,7 @@ local function createPosterSlot(parent: Instance, index: number, rescueId: strin
 	viewport.BackgroundTransparency = 1
 	viewport.Parent = paper
 
-	-- Lock badge (small corner icon shown when locked; portrait stays visible)
+	-- Lock badge — small corner icon shown while locked; the portrait stays visible
 	local blackOverlay = Instance.new("Frame")
 	blackOverlay.Name = "BlackOverlay"
 	blackOverlay.AnchorPoint = Vector2.new(1, 0)
