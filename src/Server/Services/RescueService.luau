@@ -697,7 +697,7 @@ local function createPortraitModel(rescueId: string): Model?
 	end
 	local model = source:Clone()
 	model.Name = "Portrait_" .. rescueId
-	-- Remove scripts so the portrait doesn't run AI
+	-- Strip scripts so the portrait never runs AI
 	for _, desc in ipairs(model:GetDescendants()) do
 		if desc:IsA("BaseScript") or desc:IsA("ModuleScript") then
 			desc:Destroy()
