@@ -297,7 +297,7 @@ function MapService:KnitStart()
 	craftingService = Knit.GetService("CraftingService")
 
 	runStateService.RunStarted:Connect(function()
-		-- Wait for caves, facilities, and buildings to be placed first
+		-- Wait for caves, facilities, and buildings to be placed
 		task.defer(function()
 			task.wait(1)
 			collectMapData()
