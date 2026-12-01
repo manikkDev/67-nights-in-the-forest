@@ -827,7 +827,7 @@ local function createPosterSlot(parent: Instance, index: number, rescueId: strin
 	nameLabel.TextSize = 20
 	nameLabel.Parent = paper
 
-	-- FOUND stamp (shown when rescued)
+	-- FOUND stamp shown once the kid is rescued
 	local foundStamp = Instance.new("TextLabel")
 	foundStamp.Name = "FoundStamp"
 	foundStamp.Position = UDim2.fromOffset(20, 80)
