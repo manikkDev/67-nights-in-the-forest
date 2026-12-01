@@ -803,7 +803,7 @@ local function createPosterSlot(parent: Instance, index: number, rescueId: strin
 	local overlayCorner = Instance.new("UICorner")
 	overlayCorner.CornerRadius = UDim.new(0, 6)
 	overlayCorner.Parent = blackOverlay
-	-- Lock icon in the corner badge
+	-- Lock icon pinned in the corner badge
 	local questionLabel = Instance.new("TextLabel")
 	questionLabel.Size = UDim2.fromScale(1, 1)
 	questionLabel.BackgroundTransparency = 1
