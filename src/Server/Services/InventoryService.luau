@@ -537,7 +537,7 @@ local function findJunkFolder(): Instance?
 		return nil
 	end
 
-	-- Search all descendants for a folder matching "bolts items" (case-insensitive)
+	-- Search every descendant for a folder matching "bolts items" (case-insensitive)
 	for _, desc in ipairs(assets:GetDescendants()) do
 		if desc:IsA("Folder") or desc:IsA("Model") then
 			local name = desc.Name:lower()
