@@ -650,7 +650,7 @@ local function createPortraitTemplate(rescueId: string): Model?
 	end
 	-- Apply variant styling — hat and color tint.
 	styleChildVariant(model, definition)
-	-- Parent to the shared folder so clients can replicate it.
+	-- Parent to the shared folder so clients can replicate the template.
 	local folder = portraitFolder
 	if not folder then
 		folder = Instance.new("Folder")
