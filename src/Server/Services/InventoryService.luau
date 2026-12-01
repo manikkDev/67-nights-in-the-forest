@@ -518,7 +518,7 @@ local JUNK_ASSET_NAMES: { [string]: { string } } = {
 	Tyre = { "Tyre", "Tire", "TyreModel" },
 }
 
--- Cached junk folder — searched once, then reused
+-- Cached junk folder — found once, then reused
 local junkFolderCache: Instance? = nil
 
 --[[
