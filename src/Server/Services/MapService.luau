@@ -146,7 +146,7 @@ local function createMapBoard()
 		boardModel.Name = "MapBoard"
 		boardCFrame = campfireCFrame * CFrame.new(BOARD_OFFSET, 7, 0) * CFrame.Angles(0, math.rad(-90), 0)
 
-		-- Backing board
+		-- Backing board part
 		local board = Instance.new("Part")
 		board.Name = "BoardPanel"
 		board.Size = Vector3.new(14, 9, 0.6)
