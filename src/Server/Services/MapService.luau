@@ -306,7 +306,7 @@ function MapService:KnitStart()
 	end)
 
 	runStateService.RunCleaned:Connect(function()
-		-- Don't destroy the board model — it lives in Workspace.Boards
+		-- Keep the board model — it lives in Workspace.Boards
 		-- so the user can reposition it in Studio. Just nil references.
 		mapBoard = nil
 		mapData = {}
