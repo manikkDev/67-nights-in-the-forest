@@ -520,7 +520,7 @@ function LootService:KnitStart()
 
 	runStateService.RunStarted:Connect(function(runId)
 		spawnChests()
-		-- Defer cave chest spawning so RescueService.buildCaves() runs first
+		-- Defer cave chest spawning so RescueService.buildCaves runs first.
 		-- (it also defers on RunStarted via task.defer).
 		task.defer(function()
 			task.wait(0.1)
