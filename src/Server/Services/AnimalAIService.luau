@@ -1004,7 +1004,7 @@ function AnimalAIService:SpawnNpc(speciesKey: string, cframe: CFrame, options: {
 		isRaidCultist = isRaidCultist,
 	}
 
-	-- Sanitize any unauthorized animation assets and scripts from the model.
+	-- Sanitize unauthorized animation assets and scripts from the model.
 	if isRaidCultist then
 		local doomed: { Instance } = {}
 		for _, desc in ipairs(model:GetDescendants()) do
