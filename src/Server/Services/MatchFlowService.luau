@@ -349,7 +349,7 @@ local function startRun(participants: { Player }, metadata: { [string]: any }, s
 				setState(session, "Waiting")
 				fireToSession(session, MatchFlowService.Client.Relocating, { state = "failed" })
 			end
-			-- On success Roblox removes the players and PlayerRemoving
+			-- On success Roblox removes the players; PlayerRemoving
 			-- dissolves the session.  Per-player teleport failures surface
 			-- via TeleportInitFailed -> PartyTeleportFailed, which bounces
 			-- the remaining members back to Waiting.
