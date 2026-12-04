@@ -221,7 +221,7 @@ local function buildRestroom(): Model
 	body.Parent = model
 	model.PrimaryPart = body
 
-	-- Roof
+	-- Roof slab
 	local roof = Instance.new("Part")
 	roof.Name = "Roof"
 	roof.Size = Vector3.new(9, 0.5, 7)
@@ -266,7 +266,7 @@ local function buildClinic(): Model
 	body.Parent = model
 	model.PrimaryPart = body
 
-	-- Roof
+	-- Roof slab
 	local roof = Instance.new("Part")
 	roof.Name = "Roof"
 	roof.Size = Vector3.new(11, 0.5, 9)
