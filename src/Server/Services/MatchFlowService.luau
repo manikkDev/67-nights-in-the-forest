@@ -553,7 +553,7 @@ end
               converted the marker fields yet.
 ]]
 function MatchFlowService:KnitInit()
-	-- Preserve compatibility with this project's Knit build when signal markers
+	-- Preserve compatibility with this project Knit build when signal markers
 	-- have not yet been converted during service construction.
 	local comm = self.KnitComm
 	if typeof(self.Client.RequestStart) ~= "table" then
