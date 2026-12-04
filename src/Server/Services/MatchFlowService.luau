@@ -318,7 +318,7 @@ end
     @returns  boolean
 ]]
 local function startRun(participants: { Player }, metadata: { [string]: any }, session: Session?): boolean
-	-- Single-place servers host one shared run map — one live run per
+	-- Single-place servers host one shared run map — one live run per server
 	-- server, since StartRun would force-clean an active run.  When a run
 	-- is live, relocate the whole session to a fresh reserved server of
 	-- this same place so they can play without waiting.  If the live run
