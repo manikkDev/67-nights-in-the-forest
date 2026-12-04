@@ -746,7 +746,7 @@ local function updateState(record)
 		-- Use a very large range so the nearest player is always found.
 		local nearestPlayer, distance = findNearestPlayer(position, 99999)
 		if nearestPlayer and distance then
-			-- Validate current target is still alive.
+			-- Validate the current target is still alive.
 			if record.target then
 				if not isPlayerTargetable(record.target) then
 					record.target = nearestPlayer
