@@ -757,7 +757,7 @@ local function updateState(record)
 			noteAggro(record)
 			record.state = if distance <= config.AttackRange then "Attack" else "Chase"
 		else
-			-- No players found at all; patrol toward campfire area.
+			-- With no players found, patrol toward the campfire area.
 			record.state = "Patrol"
 		end
 		return
