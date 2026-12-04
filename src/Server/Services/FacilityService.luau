@@ -277,7 +277,7 @@ local function buildClinic(): Model
 	roof.CFrame = CFrame.new(0, 7.25, 0)
 	roof.Parent = model
 
-	-- Red cross sign
+	-- Red cross sign part
 	local crossV = Instance.new("Part")
 	crossV.Name = "CrossVertical"
 	crossV.Size = Vector3.new(0.5, 2, 0.3)
