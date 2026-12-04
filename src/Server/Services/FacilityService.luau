@@ -349,7 +349,7 @@ local function spawnJunkItem(facilityModel: Model, junkId: string)
 	local spawnX = pivot.X + offsetX
 	local spawnZ = pivot.Z + offsetZ
 
-	-- Raycast to find the actual ground height at this position
+	-- Raycast to find the real ground height at this position
 	-- instead of using a flat groundY which causes floating on uneven terrain
 	local allGroundParts = worldService:GetAllGroundParts()
 	local actualGroundY = groundY
