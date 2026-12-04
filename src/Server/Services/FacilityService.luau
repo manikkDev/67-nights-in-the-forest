@@ -508,7 +508,7 @@ function FacilityService:KnitStart()
 	inventoryService = Knit.GetService("InventoryService")
 
 	runStateService.RunStarted:Connect(function()
-		-- Wait one frame so buildings are relocated and reserved first
+		-- Wait one frame so buildings relocate and reserve first
 		task.defer(spawnFacilities)
 	end)
 	runStateService.RunCleaned:Connect(function()
