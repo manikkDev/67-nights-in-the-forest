@@ -434,7 +434,7 @@ local function grantLoot(record, player: Player)
 		if math.random() <= entry.Chance then
 			local amount = math.random(entry.Min, entry.Max)
 			if entry.Resource == "RabbitMeat" or entry.Resource == "CultistGem" then
-				-- Spawn as a physical world drop so the player can pick it up.
+				-- Spawn as a physical world drop the player can pick up.
 				for _ = 1, amount do
 					local drop = inventoryService:BuildDropModel(entry.Resource)
 					if drop then
