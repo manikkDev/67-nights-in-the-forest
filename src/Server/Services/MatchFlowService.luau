@@ -584,7 +584,7 @@ function MatchFlowService:KnitStart()
 		end
 		local session = sessionsByPlayer[player]
 		local capacity = math.floor(requested)
-		-- Only allow capacity changes during setup (Waiting). Once the lobby is open
+		-- Only allow capacity changes during setup (Waiting); once the lobby is open
 		-- (Countdown), the team size is locked so no one can resize after teammates join.
 		if not session or session.host ~= player or session.state ~= "Waiting"
 			or capacity < MIN_PARTY or capacity > MAX_PARTY or capacity < #rosterFor(session)
