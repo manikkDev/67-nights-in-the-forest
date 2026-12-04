@@ -194,7 +194,7 @@ function EndingService:KnitStart()
 			return
 		end
 		returnAcks[player] = true
-		-- Clean up once every still-connected member has acknowledged.
+		-- Clean up once every connected member has acknowledged.
 		local allAcked = true
 		for _, member in ipairs(runStateService:GetMembers()) do
 			if member.Parent == Players and not returnAcks[member] then
