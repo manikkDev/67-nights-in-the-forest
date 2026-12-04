@@ -420,7 +420,7 @@ local function spawnFacilities()
 	facilities = {}
 	junkModels = {}
 
-	-- Compute ground bounds and campfire position
+	-- Compute the ground bounds and campfire position
 	local baseMap = worldService:GetBaseMap()
 	if not baseMap then
 		warn("[FacilityService] Base map not found")
