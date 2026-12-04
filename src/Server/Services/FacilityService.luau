@@ -338,7 +338,7 @@ local function spawnJunkItem(facilityModel: Model, junkId: string)
 		return
 	end
 
-	-- Scatter items widely around the facility — use a larger radius
+	-- Scatter items widely around the facility using a larger radius
 	-- and golden-angle distribution so they don't clump together.
 	local itemIndex = #junkModels + 1
 	local golden = itemIndex * 2.3999632297
