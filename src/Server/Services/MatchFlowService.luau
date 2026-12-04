@@ -82,7 +82,7 @@ type Session = {
 }
 
 -- | Configuration | --
--- Lobby → game flow timing (shared Constants with fallbacks)
+-- Lobby-to-game flow timing (shared Constants with fallbacks)
 local COUNTDOWN_SECONDS = Constants.MATCH_COUNTDOWN_SECONDS or 5
 local STORY_FADE_SECONDS = Constants.MATCH_STORY_FADE_SECONDS or 1.2
 local STORY_HOLD_SECONDS = Constants.MATCH_STORY_HOLD_SECONDS or 5
