@@ -394,7 +394,7 @@ local function populateFacility(facility)
 		spawnJunkItem(facility.model, junkId)
 	end
 
-	-- Schedule periodic respawns
+	-- Schedule the periodic respawns
 	task.delay(RESPAWN_TIME, function()
 		if not runStateService:IsActive() or not facility.model.Parent then
 			return
