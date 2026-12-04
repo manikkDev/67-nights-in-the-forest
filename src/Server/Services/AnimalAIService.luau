@@ -1123,7 +1123,7 @@ spawnPersistentPopulation = function()
 		currentLevel = WorldProgressionConfig.GetUnlockLevelForDistance(worldProgressionService:GetAccessRadius())
 	end
 
-	-- Bunnies: spawn at all levels, far from campfire, scattered
+	-- Bunnies spawn at every level, far from campfire, scattered
 	for _ = 1, PERSISTENT_TARGET_COUNTS.Bunny do
 		local position = pickSpawnPosition(BUNNY_MIN_SPAWN_DIST, BUNNY_MAX_SPAWN_DIST)
 		if position then
