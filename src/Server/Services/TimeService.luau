@@ -51,7 +51,7 @@ local TimeService = Knit.CreateService({
 })
 
 -- | Configuration | --
--- Clock window for the "day" half of the cycle (from RunConfig)
+-- Clock window for the "day" half of the cycle from RunConfig
 local DAY_START_CLOCK = RunConfig.DayStartClock
 local DAY_END_CLOCK = RunConfig.DayEndClock
 -- Lighting ambience keyed by clock phase
