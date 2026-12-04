@@ -740,7 +740,7 @@ end
 local function updateState(record)
 	local config = record.config
 
-	-- Raid cultists always chase the nearest player regardless of distance.
+	-- Raid cultists chase the nearest player regardless of distance.
 	if record.isRaidCultist then
 		local position = record.rootPart.Position
 		-- Use a very large range so we always find the nearest player.
