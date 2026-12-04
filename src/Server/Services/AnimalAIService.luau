@@ -89,7 +89,7 @@ local ALPHA_START_DAY = 3
 -- Wolf spawn rule — level 2+ distance
 local WOLF_MIN_SPAWN_DIST = 150
 local WOLF_MAX_SPAWN_DIST = 250
--- Population upkeep: target live counts per species
+-- Population upkeep — target live counts per species
 local PERSISTENT_TARGET_COUNTS = { Bunny = 8, Bear = 2, WolfModel = 3 }
 local RESPAWN_CHECK_INTERVAL = 10
 
