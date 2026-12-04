@@ -133,7 +133,7 @@ local function buildPlayground(): Model
 	local model = Instance.new("Model")
 	model.Name = "Playground"
 
-	-- Slide: ramp + ladder
+	-- Slide — ramp plus ladder
 	local slide = Instance.new("Part")
 	slide.Name = "Slide"
 	slide.Size = Vector3.new(3, 0.3, 6)
