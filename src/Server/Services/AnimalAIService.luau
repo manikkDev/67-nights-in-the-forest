@@ -743,7 +743,7 @@ local function updateState(record)
 	-- Raid cultists chase the nearest player regardless of distance.
 	if record.isRaidCultist then
 		local position = record.rootPart.Position
-		-- Use a very large range so we always find the nearest player.
+		-- Use a very large range so the nearest player is always found.
 		local nearestPlayer, distance = findNearestPlayer(position, 99999)
 		if nearestPlayer and distance then
 			-- Validate current target is still alive.
