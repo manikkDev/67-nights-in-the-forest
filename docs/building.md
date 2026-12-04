@@ -27,6 +27,6 @@ Defined in `StructureConfig.luau`:
 
 Structures have `MaxHealth` and can be damaged by raiders during cultist attacks.
 
-## Read more
+## See also
 
 - [Crafting guide](crafting-guide.md) — [Resources](resources.md) — [Tuning](tuning.md)
