@@ -463,7 +463,7 @@ local function spawnFacilities()
 				model:Destroy()
 				continue
 			end
-			-- Reserve the space BEFORE placing so subsequent facilities don't overlap
+			-- Reserve the space before placing so later facilities do not overlap
 			WorldPlacement.Reserve(placement.Position, clearanceRadius, "Facility_" .. facilityType)
 			model:SetAttribute("UnlockLevel", unlockLevel)
 			model:PivotTo(placement)
