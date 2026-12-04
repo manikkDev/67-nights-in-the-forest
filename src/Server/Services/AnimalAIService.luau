@@ -93,7 +93,7 @@ local WOLF_MAX_SPAWN_DIST = 250
 local PERSISTENT_TARGET_COUNTS = { Bunny = 8, Bear = 2, WolfModel = 3 }
 local RESPAWN_CHECK_INTERVAL = 10
 
--- Per-species vocal one-shots. `aggro` plays on entering Chase/Flee,
+-- Per-species vocal one-shots; `aggro` plays on entering Chase or Flee,
 -- `attack` on each landed hit, `hurt` on damage taken, `death` on kill.
 local Audio = AssetCatalog.Audio
 local SPECIES_SOUNDS: { [string]: { aggro: string?, attack: string?, hurt: string?, death: string? } } = {
