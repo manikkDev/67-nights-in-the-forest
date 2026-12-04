@@ -232,7 +232,7 @@ local function buildRestroom(): Model
 	roof.CFrame = CFrame.new(0, 6.25, 0)
 	roof.Parent = model
 
-	-- Divider wall
+	-- Interior divider wall
 	local divider = Instance.new("Part")
 	divider.Name = "Divider"
 	divider.Size = Vector3.new(0.3, 5.5, 6)
