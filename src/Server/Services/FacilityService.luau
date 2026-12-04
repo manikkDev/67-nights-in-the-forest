@@ -209,7 +209,7 @@ local function buildRestroom(): Model
 	local model = Instance.new("Model")
 	model.Name = "Restroom"
 
-	-- Main building
+	-- Main building shell
 	local body = Instance.new("Part")
 	body.Name = "Body"
 	body.Size = Vector3.new(8, 6, 6)
@@ -254,7 +254,7 @@ local function buildClinic(): Model
 	local model = Instance.new("Model")
 	model.Name = "Clinic"
 
-	-- Main building
+	-- Main building shell
 	local body = Instance.new("Part")
 	body.Name = "Body"
 	body.Size = Vector3.new(10, 7, 8)
