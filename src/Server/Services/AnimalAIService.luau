@@ -794,7 +794,7 @@ local function updateState(record)
 		return
 	end
 
-	-- Predator / Solitary
+	-- Predator and solitary species
 	if config.Tier == "Solitary" and config.TerritoryRadius then
 		local distFromSpawn = (position - record.spawnPosition).Magnitude
 		if record.state == "Chase" and distFromSpawn > config.TerritoryRadius then
