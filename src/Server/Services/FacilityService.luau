@@ -154,7 +154,7 @@ local function buildPlayground(): Model
 	ladder.CFrame = CFrame.new(0, 3, -3)
 	ladder.Parent = model
 
-	-- Merry-go-round: cylinder
+	-- Merry-go-round — a cylinder
 	local merry = Instance.new("Part")
 	merry.Name = "MerryGoRound"
 	merry.Size = Vector3.new(4, 0.5, 4)
