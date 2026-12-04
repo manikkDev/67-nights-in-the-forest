@@ -60,7 +60,7 @@ local FACILITY_COUNTS = {
 
 -- Per-facility loot tables (sourced from the 99 Nights wiki)
 -- Playground (common) — Bolt, Sheet Metal, Old Radio, Broken Fan, Broken Microwave, Tyre
--- Restroom (uncommon): Old Radio, Bolt, Broken Fan
+-- Restroom (uncommon) — Old Radio, Bolt, Broken Fan
 -- Clinic (rare): healing items, plus Bolt, Sheet Metal, Tyre, Old Radio,
 --                 Broken Fan, Broken Microwave, Metal Chair
 local FACILITY_LOOT = {
