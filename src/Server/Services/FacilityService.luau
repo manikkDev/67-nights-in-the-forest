@@ -404,7 +404,7 @@ local function populateFacility(facility)
 			local junkId = lootTable[math.random(1, #lootTable)]
 			spawnJunkItem(facility.model, junkId)
 		end
-		-- Re-schedule
+		-- Re-schedule the next respawn
 		task.delay(RESPAWN_TIME, function()
 			if runStateService:IsActive() and facility.model.Parent then
 				populateFacility(facility)
