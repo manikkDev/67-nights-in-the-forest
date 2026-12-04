@@ -367,7 +367,7 @@ local function spawnJunkItem(facilityModel: Model, junkId: string)
 
 	-- Get the pivot-to-lowest-part distance for the model
 	local bottomOffset = inventoryService:GetModelBottomOffset(model)
-	-- Place pivot so the lowest part sits 0.5 studs above the ground
+	-- Place the pivot so the lowest part sits 0.5 studs above ground
 	local spawnY = actualGroundY + bottomOffset + 0.5
 
 	-- Do NOT apply random rotation — keep the model's authored orientation
