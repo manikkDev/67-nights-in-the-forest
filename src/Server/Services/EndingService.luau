@@ -103,7 +103,7 @@ end
 ]]
 local function finalizeResults(reason: string, data)
 	local members = runStateService:GetMembers()
-	-- The defeat screen lists every member's final life state; it is the
+	-- The defeat screen lists each member's final life state — it is the
 	-- same for all recipients, so build it once and share it.
 	local memberStates = {}
 	for _, member in ipairs(members) do
