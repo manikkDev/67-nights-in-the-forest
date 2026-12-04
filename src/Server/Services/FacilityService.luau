@@ -166,7 +166,7 @@ local function buildPlayground(): Model
 	merry.CFrame = CFrame.new(6, 0.25, 0) * CFrame.Angles(0, 0, 90)
 	merry.Parent = model
 
-	-- Swing set: A-frame with 2 seats
+	-- Swing set — A-frame with two seats
 	local frameLeft = Instance.new("Part")
 	frameLeft.Name = "FrameLeft"
 	frameLeft.Size = Vector3.new(0.3, 6, 0.3)
