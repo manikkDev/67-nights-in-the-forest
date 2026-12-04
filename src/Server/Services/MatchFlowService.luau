@@ -658,7 +658,7 @@ function MatchFlowService:KnitStart()
 				session.routing = false
 				session.relocating = false
 				setState(session, "Waiting")
-				-- Only failed relocations see the alert — the profile-timeout
+				-- Only failed relocations show the alert — the profile-timeout
 				-- path never showed one, so flashing it there would confuse.
 				if wasRelocating then
 					fireToSession(session, MatchFlowService.Client.Relocating, { state = "failed" })
