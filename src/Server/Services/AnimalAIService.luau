@@ -1117,7 +1117,7 @@ spawnPersistentPopulation = function()
 	end
 	persistentSpawned = true
 
-	-- Determine current campfire level from access radius
+	-- Determine the campfire level from the access radius
 	local currentLevel = 1
 	if worldProgressionService then
 		currentLevel = WorldProgressionConfig.GetUnlockLevelForDistance(worldProgressionService:GetAccessRadius())
