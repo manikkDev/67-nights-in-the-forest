@@ -342,7 +342,7 @@ local function startRun(participants: { Player }, metadata: { [string]: any }, s
 			local moved = sessionRoutingService
 				and sessionRoutingService:RelocateParty(session.partyId, participantsFor(session))
 			if not moved then
-				-- Teleport refused (e.g. Studio playtests) — bounce back to
+				-- Teleport refused (e.g. Studio playtests) — bounce back
 				-- Waiting first so the "failed" alert lands after the UI reset.
 				session.routing = false
 				session.relocating = false
