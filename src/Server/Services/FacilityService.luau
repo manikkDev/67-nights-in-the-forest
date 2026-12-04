@@ -370,7 +370,7 @@ local function spawnJunkItem(facilityModel: Model, junkId: string)
 	-- Place the pivot so the lowest part sits 0.5 studs above ground
 	local spawnY = actualGroundY + bottomOffset + 0.5
 
-	-- Do NOT apply random rotation — keep the model's authored orientation
+	-- Do not apply random rotation — keep the authored orientation
 	-- so it appears upright as designed.  Only apply a small random Y rotation.
 	local yaw = (math.random() - 0.5) * math.rad(30)  -- +/- 15 degrees
 	model:PivotTo(CFrame.new(spawnX, spawnY, spawnZ) * CFrame.Angles(0, yaw, 0))
