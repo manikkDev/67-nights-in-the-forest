@@ -136,7 +136,7 @@ local SAFE_ZONE_LINE_MATERIAL = Enum.Material.Neon
 local SAFE_ZONE_LINE_TRANSPARENCY = 0
 local SAFE_ZONE_LINE_OFF_TRANSPARENCY = 1
 local SAFE_ZONE_BROADCAST_THRESHOLD = 0.5
--- Stray-log pickup scanning
+-- Stray-log pickup scanning and collection
 local LOG_SCAN_INTERVAL = 0.2
 local LOG_SCAN_RADIUS = 14
 
