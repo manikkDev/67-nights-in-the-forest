@@ -190,7 +190,7 @@ local function registerKeyframeAnims(model: Model)
 
 	for _, kfs in ipairs(kfFolder:GetChildren()) do
 		if kfs:IsA("KeyframeSequence") then
-			-- RegisterKeyframeSequence returns a hash (not a numeric asset ID).
+			-- RegisterKeyframeSequence returns a hash, not a numeric asset ID.
 			-- It must be used as-is without the "rbxassetid://" prefix.
 			local assetId = KSSP:RegisterKeyframeSequence(kfs)
 			local animObj = animFolder:FindFirstChild(kfs.Name)
