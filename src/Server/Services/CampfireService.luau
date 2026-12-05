@@ -358,7 +358,7 @@ end
     @summary  Save the shared campfire state to every player's profile.
 ]]
 local function saveCampfireState()
-	-- Single-place build: bystanders in the lobby must not inherit the
+	-- Single-place build — lobby bystanders must not inherit the
 	-- running party's campfire progress into their profile.
 	for _, player in ipairs(Players:GetPlayers()) do
 		if spawnService and spawnService:IsPlayerSpawned(player) then
