@@ -469,7 +469,7 @@ local function spawnStalker(key: string)
 
 	buildAnimationTracks(stalker)
 
-	-- Note: Procedural gait is disabled for the Deer because we now have
+	-- Note — procedural gait is disabled for the Deer because we now have
 	-- proper KeyframeSequence-based animations registered via
 	-- KeyframeSequenceProvider that handle all joint movement.
 	-- Using both would conflict as they both set Motor6D.Transform.
