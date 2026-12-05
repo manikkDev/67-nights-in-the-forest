@@ -255,7 +255,7 @@ local function buildAnimationTracks(stalker)
 		animator.Parent = humanoid
 	end
 
-	-- Register KeyframeSequences FIRST so the Animations folder has valid local IDs
+	-- Register KeyframeSequences first so the Animations folder has valid local IDs
 	registerKeyframeAnims(stalker.model)
 
 	--[[
