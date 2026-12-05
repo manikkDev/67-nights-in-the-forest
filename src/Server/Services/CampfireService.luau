@@ -305,7 +305,7 @@ local function processLevelUps()
 		CampfireService.LevelChangedServer:Fire(level, level - 1)
 	end
 
-	-- Cap progress at the final level's requirement so the bar sits at 100%.
+	-- Cap progress at the final level requirement so the bar reads 100%.
 	if level == #MAX_FUEL_BY_LEVEL then
 		local cap = LEVEL_REQUIREMENTS[level] or 0
 		if levelProgress > cap then
