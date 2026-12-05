@@ -408,7 +408,7 @@ local function spawnStalker(key: string)
 	model:PivotTo(CFrame.new(DORMANT_HOLDING_POSITION))
 
 	local humanoid = model:FindFirstChildOfClass("Humanoid") or model:FindFirstChild("NPC")
-	-- Prefer HRP (the actual PrimaryPart) over HumanoidRootPart, since
+	-- Prefer HRP, the actual PrimaryPart, over HumanoidRootPart since
 	-- HumanoidRootPart may be a non-colliding anchored dummy in custom rigs
 	local rootPart = model:FindFirstChild("HRP") or model:FindFirstChild("HumanoidRootPart")
 	if not humanoid or not rootPart then
