@@ -491,7 +491,7 @@ function BuildingService.Client:GetPreviewModel(player: Player, structureId: str
 		return nil
 	end
 	styleBed(model, definition.Id)
-	-- Strip all scripts and make all parts non-collidable, semi-transparent
+	-- Strip all scripts; make parts non-collidable and semi-transparent
 	for _, descendant in ipairs(model:GetDescendants()) do
 		if descendant:IsA("BaseScript") or descendant:IsA("ModuleScript") then
 			descendant:Destroy()
