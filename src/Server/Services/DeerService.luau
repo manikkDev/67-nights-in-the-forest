@@ -289,7 +289,7 @@ local function buildAnimationTracks(stalker)
 						and animInstance.Name ~= "StunnedStart"
 						and animInstance.Name ~= "StunnedEnd"
 						and animInstance.Name ~= "Attack"
-					-- Set explicit priorities so Attack/Stunned override Walk/Run
+					-- Set explicit priorities so Attack and Stunned override Walk and Run
 					if animInstance.Name == "Attack" or animInstance.Name == "Jumpscare" or animInstance.Name == "Scared" then
 						track.Priority = Enum.AnimationPriority.Action4
 					elseif animInstance.Name:match("^Stunned") then
