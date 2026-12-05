@@ -414,7 +414,7 @@ local function findTableCounters(model: Model): (TextLabel?, TextLabel?)
 		if label.Name:find("ObjectParts") then
 			return true
 		end
-		-- Also accept "Part|xxxx" labels that show a number (like "     0")
+		-- Also accept Part|xxxx labels that show a number (like "     0")
 		-- but only if they're not showing emoji.
 		if isNumericText(label.Text) then
 			return true
