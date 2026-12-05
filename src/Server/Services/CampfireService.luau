@@ -107,7 +107,7 @@ local FEED_COOLDOWN = 1
 local WOOD_FUEL_VALUE = 25
 local WOOD_LEVEL_VALUE_BASE = 10
 
--- Fuel capacity, drain rate, and level-up costs
+-- Fuel capacity, drain rate, and level-up cost table
 local MAX_FUEL_BY_LEVEL = { 100, 140, 190, 250, 320, 400 }
 local SAFE_ZONE_RADIUS_BY_LEVEL = WorldProgressionConfig.SafeZoneRadiusByLevel
 local FUEL_DRAIN_BASE = 100 / 600
