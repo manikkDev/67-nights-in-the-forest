@@ -126,7 +126,7 @@ local LIGHT_RANGE_LEVEL_MULTIPLIER = { 0.85, 1.0, 1.08, 1.16, 1.24, 1.4 }
 local LIGHT_BRIGHTNESS_MIN = 0.8
 local LIGHT_BRIGHTNESS_MAX = 2
 local FUEL_BROADCAST_INTERVAL = 1
--- Safe-zone boundary ring visuals
+-- Safe-zone boundary ring visuals and dots
 local SAFE_ZONE_LINE_COUNT = 40
 local SAFE_ZONE_LINE_THICKNESS = 0.8
 local SAFE_ZONE_LINE_HEIGHT = 0.05
