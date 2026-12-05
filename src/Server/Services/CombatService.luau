@@ -151,7 +151,7 @@ end
     @param    signal  KnitSignal
 ]]
 local function broadcastToAll(signal, ...)
-	-- Hit feedback only reaches participants; lobby bystanders on the
+	-- Hit feedback reaches only participants; lobby bystanders on the
 	-- shared place must not see combat signals meant for the run.
 	local targets = if runStateService then runStateService:GetMembers() else Players:GetPlayers()
 	for _, player in ipairs(targets) do
