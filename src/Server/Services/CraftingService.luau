@@ -333,7 +333,7 @@ local function cleanManualBench(): Model?
 		return nil
 	end
 
-	-- Clone first so the visuals are preserved.
+	-- Clone first so the visuals are kept.
 	local clone = original:Clone()
 	clone.Name = "CraftingBench"
 	clone:BreakJoints()
