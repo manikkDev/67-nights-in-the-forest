@@ -160,7 +160,7 @@ local groundPart: BasePart? = nil
 local fireInstance: Fire? = nil
 local pointLight: PointLight? = nil
 local fireSound: Sound? = nil
--- Debounce + broadcast timers for fuel ticks and HUD updates
+-- Debounce and broadcast timers for fuel ticks and HUD updates
 local feedCooldowns: { [Player]: number } = {}
 local fuelBroadcastTimer = 0
 local logScanTimer = 0
