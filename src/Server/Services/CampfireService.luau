@@ -526,7 +526,7 @@ local function broadcastSafeZone(target: Player?, force: boolean?)
 	updateSafeZone()
 
 	-- Keep the replicated properties in sync with server state.
-	-- The SafeZoneChanged signal below is throttled to avoid spamming clients.
+	-- The SafeZoneChanged signal below is throttled to avoid client spam.
 	if CampfireService.Client.SafeZoneRadius and CampfireService.Client.SafeZoneRadius:Get() ~= currentSafeZoneRadius then
 		CampfireService.Client.SafeZoneRadius:Set(currentSafeZoneRadius)
 	end
