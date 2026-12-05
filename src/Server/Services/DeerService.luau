@@ -351,7 +351,7 @@ local function playTrack(stalker, name: string)
 	-- Do not restart if already playing — avoids stutter on looping tracks
 	-- that are called every Heartbeat like Walk/Run/Idle)
 	if track.IsPlaying then return end
-	-- Only stop locomotion tracks to avoid nuking Attack/Stunned animations
+	-- Only stop locomotion tracks to avoid killing Attack and Stunned animations
 	local locomotionTracks = { Walk = true, Run = true, Idle = true }
 	for trackName, t in pairs(stalker.tracks) do
 		if t ~= track and t.IsPlaying and locomotionTracks[trackName] then
