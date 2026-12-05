@@ -114,7 +114,7 @@ local FUEL_DRAIN_BASE = 100 / 600
 local FUEL_DRAIN_MULTIPLIER_BY_LEVEL = { 1.0, 0.9, 0.82, 0.75, 0.68, 0.6 }
 local LEVEL_REQUIREMENTS = { 50, 100, 180, 300, 450, 450 }
 
--- Fire & light visual scaling with fuel/level
+-- Fire and light visual scaling keyed to fuel and level
 local FIRE_SIZE_MIN = 0.5
 local FIRE_SIZE_MAX = 12
 local FIRE_SIZE_LEVEL_MULTIPLIER = { 0.85, 1.0, 1.08, 1.16, 1.24, 1.4 }
