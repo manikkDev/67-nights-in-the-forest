@@ -471,7 +471,7 @@ local function spawnStalker(key: string)
 
 	-- Note — procedural gait is disabled for the Deer because we now have
 	-- proper KeyframeSequence-based animations registered via
-	-- KeyframeSequenceProvider that handle all joint movement.
+	-- KeyframeSequenceProvider handles all joint movement.
 	-- Using both would conflict as they both set Motor6D.Transform.
 
 	stalkers[key] = stalker
