@@ -503,7 +503,7 @@ function BuildingService.Client:GetPreviewModel(player: Player, structureId: str
 			descendant.Transparency = 0.5
 		end
 	end
-	-- Parent to the player so it's accessible on the client
+	-- Parent to the player so it is accessible on the client
 	model.Parent = player
 	return model
 end
