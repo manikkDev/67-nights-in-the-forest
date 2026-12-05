@@ -635,7 +635,7 @@ local function updateStalkerState(stalker)
 
 	local currentPhase = timeService and timeService:GetCurrentPhase() or "Day"
 
-	-- Phase transition — pick which stalker hunts tonight
+	-- Phase transition — pick the stalker hunting tonight.
 	if currentPhase ~= lastPhase then
 		lastPhase = currentPhase
 		if currentPhase == "Night" then
