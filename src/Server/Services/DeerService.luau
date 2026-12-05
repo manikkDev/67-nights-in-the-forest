@@ -377,7 +377,7 @@ local function enterDormant(stalker)
 		stalker.rootPart.Anchored = true
 	end
 	stopAllTracks(stalker)
-	-- Reset pathfinding state
+	-- Reset the pathfinding state
 	stalker.waypoints = nil
 	stalker.waypointIndex = 1
 	stalker.lastPathRecompute = 0
@@ -1240,7 +1240,7 @@ function DeerService:ApplyFlashlightStun(model: Model, player: Player): boolean
 			stalker.humanoid.WalkSpeed = 0
 			playStalkerSound(stalker, "stun")
 			stalker.stunEndPlayed = false
-			-- Reset pathfinding state so stale waypoints don't interfere after recovery
+			-- Reset the pathfinding state so stale waypoints don't interfere after recovery
 			stalker.waypoints = nil
 			stalker.waypointIndex = 1
 			stalker.lastPathRecompute = 0
