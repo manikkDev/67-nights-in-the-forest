@@ -421,7 +421,7 @@ local function spawnStalker(key: string)
 	-- the stalker's position via model.PrimaryPart
 	model.PrimaryPart = rootPart
 
-	-- Anchor the root part to keep the model suspended at the dormant position.
+	-- Anchor the root part so the model stays suspended at the dormant position.
 	-- It will be un-anchored when the stalker activates at night.
 	rootPart.Anchored = true
 	-- Un-anchor everything else (including HumanoidRootPart, which is welded
