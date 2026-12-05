@@ -568,7 +568,7 @@ function BuildingService.Client:RequestPlace(player: Player, tokenId: string, re
 	end
 	styleBed(model, definition.Id)
 
-	-- Align the model so its actual bounding box bottom sits on the ground.
+	-- Align the model so its bounding-box bottom sits on the ground.
 	-- finalCFrame is based on the footprint center, which may not match the
 	-- model's true pivot or bounding box, causing floating/sinking.
 	local aabbCF, aabbSize = model:GetBoundingBox()
