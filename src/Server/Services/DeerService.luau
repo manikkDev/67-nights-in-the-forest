@@ -409,7 +409,7 @@ local function spawnStalker(key: string)
 
 	local humanoid = model:FindFirstChildOfClass("Humanoid") or model:FindFirstChild("NPC")
 	-- Prefer HRP, the actual PrimaryPart, over HumanoidRootPart since
-	-- HumanoidRootPart may be a non-colliding anchored dummy in custom rigs
+	-- HumanoidRootPart can be a non-colliding anchored dummy in custom rigs.
 	local rootPart = model:FindFirstChild("HRP") or model:FindFirstChild("HumanoidRootPart")
 	if not humanoid or not rootPart then
 		warn("[DeerService] Template", def.ModelName, "missing Humanoid/root part")
