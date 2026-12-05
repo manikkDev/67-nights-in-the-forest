@@ -417,7 +417,7 @@ local function spawnStalker(key: string)
 		return
 	end
 
-	-- Set PrimaryPart so external services (FlashlightService) can locate
+	-- Set PrimaryPart so external services like FlashlightService can locate
 	-- the stalker's position via model.PrimaryPart
 	model.PrimaryPart = rootPart
 
