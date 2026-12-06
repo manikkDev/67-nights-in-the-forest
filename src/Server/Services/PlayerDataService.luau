@@ -220,7 +220,7 @@ end
 ]]
 local function loadProfile(player: Player)
 	local profile = profileStore:LoadProfileAsync(tostring(player.UserId), function(placeId, gameJobId)
-		-- Stale session locks are common in Studio — playtests die without
+		-- Stale session locks are routine in Studio — playtests die without
 		-- releasing) — steal them immediately. In production, ForceLoad
 		-- requests the holding session to release; that session's
 		-- ListenToRelease kicks its copy of the player, so the newest
