@@ -310,7 +310,7 @@ local function autoGrindTouched(model: Model)
 	if not resourceName then
 		return
 	end
-	-- Only process junk items or Wood.
+	-- Process only junk items or Wood.
 	local isJunk = JunkItemConfig[resourceName] ~= nil
 	local isWood = resourceName == "Wood"
 	if not isJunk and not isWood then
