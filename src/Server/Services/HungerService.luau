@@ -52,7 +52,7 @@ local BROADCAST_INTERVAL = 1
 local playerDataService: any = nil
 local spawnService: any = nil
 local playerLifeService: any = nil
--- HUD broadcast accumulator counter
+-- HUD broadcast accumulator
 local broadcastTimer = 0
 
 -- // FUNCTIONS // --
