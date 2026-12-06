@@ -125,7 +125,7 @@ local function buildAxeTool(): Tool?
 	-- GripPos — hand sits 1.5 studs along the mesh local Y at the shaft bottom
 	-- GripUp — mesh local Y maps to tool Up so the blade points up
 	-- GripForward — mesh local -Z maps to tool Forward so the blade faces forward
-	-- GripRight: mesh local X maps to tool Right
+	-- GripRight — mesh local X maps to tool Right
 	tool.GripPos = Vector3.new(0, -1.5, 0)
 	tool.GripUp = Vector3.new(0, 1, 0)
 	tool.GripForward = Vector3.new(1, 0, 0)
