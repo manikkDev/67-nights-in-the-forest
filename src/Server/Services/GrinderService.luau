@@ -334,7 +334,7 @@ local function autoGrindTouched(model: Model)
 	local craftingService = Knit.GetService("CraftingService")
 
 	if isWood then
-		-- Wood -> WoodenSheet (1 wood = 1 wooden sheet).
+		-- Wood becomes WoodenSheet at a 1:1 ratio.
 		-- WoodenSheet is a bench-only shared resource — it is NOT added
 		-- to the player's personal inventory. It only goes to the shared
 		-- crafting total so the whole team can craft from it.
