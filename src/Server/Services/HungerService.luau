@@ -87,7 +87,7 @@ local function tickPlayer(player: Player, dt: number)
 	if spawnService and not spawnService:IsPlayerSpawned(player) then
 		return
 	end
-	-- Downed or eliminated bodies neither burn hunger nor eat; starving
+	-- Downed or eliminated bodies neither burn hunger nor eat — starving
 	-- them to 0 while downed would guarantee a death spiral after revive.
 	if playerLifeService and not playerLifeService:IsAlive(player) then
 		return
