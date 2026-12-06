@@ -192,7 +192,7 @@ local function updateBatteries(dt: number)
 			if current <= 0 then
 				current = 0
 				beamActive[player] = false
-				-- Force the visual beam off for every client
+				-- Force the visual beam off on every client
 				applyBeamVisuals(player, false)
 				broadcastBattery(player)
 			end
