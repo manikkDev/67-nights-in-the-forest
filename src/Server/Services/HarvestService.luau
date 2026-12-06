@@ -120,7 +120,7 @@ local function buildAxeTool(): Tool?
 	-- The axe mesh ships with a built-in ~91 degree Z and ~25 degree Y rotation,
 	-- which means the mesh's long axis (Y, 4 studs) is actually pointing
 	-- along the world X axis after the part's rotation is applied.
-	-- For a natural R15 grip, we need the hand to hold the bottom of the
+	-- For a natural R15 grip the hand holds the bottom of the
 	-- shaft with the blade pointing up and slightly forward.
 	-- GripPos: hand sits 1.5 studs along the mesh's local Y (shaft bottom)
 	-- GripUp: mesh local Y maps to tool Up (blade points up)
