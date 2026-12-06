@@ -45,7 +45,7 @@ local GrinderService = Knit.CreateService({
 })
 
 -- | Configuration | --
--- Default spot: well clear of the bench (bench is at +14, 0, 0 from campfire).
+-- Default spot — well clear of the bench at +14, 0, 0 from campfire.
 local GRINDER_OFFSET = CFrame.new(14, 0, 18)
 local GRIND_RANGE = 10
 local GRIND_COOLDOWN = 0.15
