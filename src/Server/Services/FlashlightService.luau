@@ -339,7 +339,7 @@ function FlashlightService.Client:SetBeamActive(player: Player, isActive: boolea
 		aimDirections[player] = nil
 		aimTimestamps[player] = nil
 	end
-	-- Set the light on the server-side tool so the beam replicates to
+	-- Set the light on the server-side tool so the beam replicates
 	-- every teammate instead of only existing on the wielder's client.
 	applyBeamVisuals(player, isActive)
 	broadcastBattery(player)
