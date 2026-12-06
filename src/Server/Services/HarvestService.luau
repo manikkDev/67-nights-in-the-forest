@@ -117,7 +117,7 @@ local function buildAxeTool(): Tool?
 	tool.Name = AXE_TOOL_NAME
 	tool.RequiresHandle = true
 
-	-- The axe mesh has a built-in rotation of ~91° on Z and ~25° on Y,
+	-- The axe mesh ships with a built-in ~91 degree Z and ~25 degree Y rotation,
 	-- which means the mesh's long axis (Y, 4 studs) is actually pointing
 	-- along the world X axis after the part's rotation is applied.
 	-- For a natural R15 grip, we need the hand to hold the bottom of the
