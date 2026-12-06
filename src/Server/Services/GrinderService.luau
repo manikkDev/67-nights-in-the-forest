@@ -335,7 +335,7 @@ local function autoGrindTouched(model: Model)
 
 	if isWood then
 		-- Wood becomes WoodenSheet at a 1:1 ratio.
-		-- WoodenSheet is a bench-only shared resource — it is NOT added
+		-- WoodenSheet is a bench-only shared resource — it is not added
 		-- to the player's personal inventory. It only goes to the shared
 		-- crafting total so the whole team can craft from it.
 		if runStateService:IsActive() and runStateService:IsMember(player) then
