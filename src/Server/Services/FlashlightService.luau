@@ -247,7 +247,7 @@ local function isBeamAlignedWithStalker(player: Player, stalker: Model): boolean
 		aim = handle.CFrame.LookVector
 	end
 	local fullAngle = BEAM_MIN_ANGLE + (BEAM_MAX_ANGLE - BEAM_MIN_ANGLE) * charge
-	-- Widen the angle when the deer is close (within 15 studs) for more reliable stuns
+	-- Widen the angle within 15 studs for more reliable stuns
 	local angleBonus = if distance < 15 then math.rad(20) else 0
 	local angle = math.acos(math.clamp(aim.Unit:Dot(toStalker.Unit), -1, 1))
 	if angle > math.rad(fullAngle * 0.5) + angleBonus then
