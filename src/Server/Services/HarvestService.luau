@@ -122,7 +122,7 @@ local function buildAxeTool(): Tool?
 	-- along the world X axis after the part's rotation is applied.
 	-- For a natural R15 grip the hand holds the bottom of the
 	-- shaft with the blade pointing up and slightly forward.
-	-- GripPos: hand sits 1.5 studs along the mesh's local Y (shaft bottom)
+	-- GripPos — hand sits 1.5 studs along the mesh local Y at the shaft bottom
 	-- GripUp: mesh local Y maps to tool Up (blade points up)
 	-- GripForward: mesh local -Z maps to tool Forward (blade faces forward)
 	-- GripRight: mesh local X maps to tool Right
