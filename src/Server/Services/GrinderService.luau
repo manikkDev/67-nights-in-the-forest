@@ -316,7 +316,7 @@ local function autoGrindTouched(model: Model)
 	if not isJunk and not isWood then
 		return
 	end
-	-- Debounce: each model can only be ground once.
+	-- Debounce — each model can only be ground once.
 	if touchCooldowns[model] then
 		return
 	end
