@@ -47,7 +47,7 @@ PlayerDataService.ProfileLoaded = Signal.new()
 PlayerDataService.HighestDayUpdated = Signal.new()
 
 -- | State Management | --
--- ProfileService store handle and the live per-player profile map
+-- ProfileService store handle plus the live per-player profile map
 local profileStore = ProfileService.GetProfileStore(Constants.STORE_NAME, ProfileTemplate)
 local profiles = {}
 
