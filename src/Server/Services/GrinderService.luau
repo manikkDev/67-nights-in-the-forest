@@ -213,7 +213,7 @@ local function setupBladeSpin(model: Model, blade: BasePart)
 	bladeHinge.MotorMaxTorque = 1000
 	bladeHinge.Parent = model
 
-	-- AngularVelocity drives the spin speed
+	-- AngularVelocity drives the blade spin speed
 	bladeAngularVel = Instance.new("AngularVelocity")
 	bladeAngularVel.Name = "BladeSpin"
 	bladeAngularVel.Attachment0 = bladeAttachment0
