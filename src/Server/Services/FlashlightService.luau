@@ -237,7 +237,7 @@ local function isBeamAlignedWithStalker(player: Player, stalker: Model): boolean
 	if distance > range or distance < 0.1 then
 		return false
 	end
-	-- When the deer is very close (within 5 studs), skip the angle check
+	-- When the deer is within 5 studs, skip the angle check
 	-- — the beam is essentially on top of the deer, so it should always stun
 	if distance <= 5 then
 		return true
