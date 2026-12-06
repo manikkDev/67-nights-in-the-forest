@@ -204,7 +204,7 @@ local function setupBladeSpin(model: Model, blade: BasePart)
 	bladeAttachment1.Position = blade.Position - anchorPart.Position
 	bladeAttachment1.Parent = anchorPart
 
-	-- HingeConstraint lets the blade rotate around the Y axis
+	-- The HingeConstraint lets the blade rotate around the Y axis
 	bladeHinge = Instance.new("HingeConstraint")
 	bladeHinge.Name = "BladeHinge"
 	bladeHinge.Attachment0 = bladeAttachment0
