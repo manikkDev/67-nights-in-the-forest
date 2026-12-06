@@ -41,7 +41,7 @@ local PlayerDataService = Knit.CreateService({
 	Client = {},
 })
 
--- Server-side signal (player) — fired when the profile finishes loading and session-locks.
+-- Server-side signal (player) — fired when the profile finishes loading.
 PlayerDataService.ProfileLoaded = Signal.new()
 -- Server-side signal (player, newBestDay) — fired when Records.HighestDay improves.
 PlayerDataService.HighestDayUpdated = Signal.new()
