@@ -381,7 +381,7 @@ local function connectTouchHandlers(model: Model)
 				if not hitModel then
 					return
 				end
-				-- Process models with a Resource attribute that's junk or Wood.
+				-- Process models whose Resource attribute is junk or Wood.
 				local res = hitModel:GetAttribute("Resource")
 				if res and (JunkItemConfig[res] or res == "Wood") then
 					autoGrindTouched(hitModel)
