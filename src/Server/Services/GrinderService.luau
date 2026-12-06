@@ -193,7 +193,7 @@ local function setupBladeSpin(model: Model, blade: BasePart)
 		return
 	end
 
-	-- Create attachments on both the blade and the anchor
+	-- Create attachments on both the blade and the anchor part
 	bladeAttachment0 = Instance.new("Attachment")
 	bladeAttachment0.Name = "BladeAtt"
 	bladeAttachment0.Position = Vector3.zero
