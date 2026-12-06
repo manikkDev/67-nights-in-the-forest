@@ -233,7 +233,7 @@ local function isBeamAlignedWithStalker(player: Player, stalker: Model): boolean
 	local distance = toStalker.Magnitude
 	local charge = math.clamp((battery[player] or 100) / 100, 0, 1)
 	local range = BEAM_MIN_RANGE + (BEAM_MAX_RANGE - BEAM_MIN_RANGE) * charge
-	-- Use a small minimum distance instead of 0 so very close targets still work
+	-- Use a small minimum distance instead of zero so close targets still work
 	if distance > range or distance < 0.1 then
 		return false
 	end
