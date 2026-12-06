@@ -188,7 +188,7 @@ local function setupBladeSpin(model: Model, blade: BasePart)
 		end
 	end
 	if not anchorPart or anchorPart == blade then
-		-- Can't set up spin without an anchor
+		-- Cannot set up the spin without an anchor
 		blade.Anchored = true
 		return
 	end
