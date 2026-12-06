@@ -297,7 +297,7 @@ local function checkAllBeams()
 		end
 	end
 
-	-- Also check players who have the flashlight equipped and SpotLight
+	-- Also check players with the flashlight equipped and SpotLight
 	-- enabled, even if the client never reported beam state via remote.
 	for _, player in ipairs(Players:GetPlayers()) do
 		if beamActive[player] then
