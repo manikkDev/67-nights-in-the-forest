@@ -182,7 +182,7 @@ local function updateBatteries(dt: number)
 		local current = battery[player]
 		local canUseBeam = playerLifeService == nil or playerLifeService:IsAlive(player)
 		if isActive and (not canUseBeam or not hasFlashlightEquipped(player)) then
-			-- Downed/eliminated players and dropped tools cannot keep the beam on.
+			-- Downed or eliminated players and dropped tools cannot keep the beam on.
 			beamActive[player] = false
 			applyBeamVisuals(player, false)
 			isActive = false
