@@ -76,7 +76,7 @@ type MovementState = {
 	platformStand: boolean,
 }
 
--- The active body-drag constraint pair plus its refresh bookkeeping.
+-- The active body-drag constraint pair plus refresh bookkeeping.
 type BodyDrag = {
 	target: Player,
 	root: BasePart,
