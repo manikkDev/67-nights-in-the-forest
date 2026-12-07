@@ -205,7 +205,7 @@ local function broadcastPhase(payload: { [string]: any }?)
 	local data = payload or {}
 	data.phase = phase
 	data.runId = runId
-	-- Single-place servers also host lobby bystanders: live-run phases go
+	-- Single-place servers also host lobby bystanders — live-run phases go
 	-- to members only, but the post-cleanup "Lobby" reset must reach
 	-- everyone since members is already emptied by then.
 	local targets = if phase == "Lobby" then Players:GetPlayers() else RunStateService:GetMembers()
