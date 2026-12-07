@@ -309,7 +309,7 @@ function ScrapScatterService:KnitStart()
 		isRunning = true
 		lastScatteredLevel = 1
 
-		-- Wait for buildings and facilities to be placed first
+		-- Wait for buildings and facilities to be placed
 		task.defer(function()
 			task.wait(0.25)
 			-- Scatter items for every already-unlocked level
