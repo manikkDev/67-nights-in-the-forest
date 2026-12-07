@@ -210,7 +210,7 @@ end
 
 local RAGDOLL_PREFIX = "LifeRagdoll_"
 
--- Hand the whole character assembly to the given network owner (nil = server).
+-- Hand the whole character assembly to the given network owner.
 -- A downed body must be server-simulated on every client or the owning client
 -- keeps predicting it and fights the drag constraints.
 --[[
