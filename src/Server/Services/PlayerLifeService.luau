@@ -283,7 +283,7 @@ local function applyRagdoll(player: Player, character: Model)
 		socket.TwistUpperAngle = if neck then 15 else 45
 		socket.Parent = p1
 		-- Adjacent parts were collision-suppressed by the Motor6D — without
-		-- NoCollisionConstraint the socketed joint jitters against itself.
+		-- Without NoCollisionConstraint the socketed joint jitters against itself.
 		local noc = Instance.new("NoCollisionConstraint")
 		noc.Name = RAGDOLL_PREFIX .. "NoCollide"
 		noc.Part0 = p0
