@@ -371,7 +371,7 @@ local function applyBodyPresentation(player: Player, state: LifeState)
 	end
 	root.Anchored = false
 	if not ragdollData[player] then
-		-- Pitch the whole character flat (face down) before the sockets engage.
+		-- Pitch the whole character flat before the sockets engage.
 		local pivot = character:GetPivot()
 		character:PivotTo(
 			CFrame.new(pivot.Position + Vector3.new(0, 0.4, 0))
