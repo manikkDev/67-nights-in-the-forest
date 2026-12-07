@@ -769,7 +769,7 @@ function PlayerLifeService.Client:RequestBandageRevive(player: Player): boolean
 	if not runStateService or not runStateService:IsActive() or not runStateService:IsMember(player) then return false end
 	local reviverRoot = player.Character and player.Character:FindFirstChild("HumanoidRootPart")
 	if not reviverRoot then return false end
-	-- Find nearest downed member within revive range
+	-- Find the nearest downed member within revive range
 	local nearest: Player? = nil
 	local nearestDist = math.huge
 	for _, member in ipairs(runMembers()) do
