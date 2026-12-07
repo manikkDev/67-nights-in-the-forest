@@ -84,7 +84,7 @@ local spawnService: any = nil
 local campfireService: any = nil
 local animalAIService: any = nil
 
--- Run id and phase, the member set, and the named multiplier sources feeding the score
+-- Run id, phase, member set, and the multiplier sources feeding the score
 local runId = ""
 local phase: RunPhase = "Lobby"
 local runStartedAt = 0
