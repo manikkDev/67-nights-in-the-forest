@@ -202,7 +202,7 @@ local function ensureRevivePrompt(player: Player)
 		PlayerLifeService:TryRevive(reviver, player)
 	end)
 	-- Drag body via click — CarryController handles click-to-drag client-side.
-	-- We no longer create a DragBodyPrompt here; the character's LifeState attribute
+	-- No DragBodyPrompt is created here; the character LifeState attribute
 	-- is sufficient for clients to detect a draggable body on click.
 end
 
