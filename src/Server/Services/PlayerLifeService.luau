@@ -187,7 +187,7 @@ local function ensureRevivePrompt(player: Player)
 	end
 	removeRevivePrompts(character)
 
-	-- Revive prompt (requires Bandage, 5-second hold)
+	-- Revive prompt — requires Bandage, 5-second hold
 	local prompt = Instance.new("ProximityPrompt")
 	prompt.Name = "RevivePrompt"
 	prompt.ActionText = "Revive with Bandage"
