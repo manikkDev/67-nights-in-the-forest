@@ -482,7 +482,7 @@ function RunStateService:CleanupRun(reason: string)
 	cleanupCallbacks = {}
 
 	if RunService:IsStudio() then
-		-- Keep the Runtime folder visible in Studio edit mode so the
+		-- Keep the Runtime folder visible in Studio edit mode so
 		-- developer can inspect and reposition run-created objects. The
 		-- folder is cleared on the next StartRun.
 		if runtimeFolder then
