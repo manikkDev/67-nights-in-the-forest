@@ -364,7 +364,7 @@ local function applyBodyPresentation(player: Player, state: LifeState)
 	for _, stateType in ipairs(RAGDOLL_DISABLED_STATES) do
 		humanoid:SetStateEnabled(stateType, false)
 	end
-	-- Stop the default health-regen script so downed bodies do not self-heal.
+	-- Stop the default health-regen script so downed bodies never self-heal.
 	local healthScript = character:FindFirstChild("Health")
 	if healthScript and healthScript:IsA("BaseScript") then
 		healthScript.Disabled = true
