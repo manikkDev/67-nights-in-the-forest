@@ -211,7 +211,7 @@ end
 local RAGDOLL_PREFIX = "LifeRagdoll_"
 
 -- Hand the whole character assembly to the given network owner.
--- A downed body must be server-simulated on every client or the owning client
+-- A downed body must be server-simulated on every client or the owner
 -- keeps predicting it and fights the drag constraints.
 --[[
     @summary  Set the network owner of every unanchored part in a
