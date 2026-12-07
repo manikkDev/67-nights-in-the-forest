@@ -45,7 +45,7 @@ local SpawnService = Knit.CreateService({
 	},
 })
 
--- Server-side PlayerSpawned mirror for other services.
+-- Server-side PlayerSpawned mirror for sibling services.
 SpawnService.PlayerSpawned = Signal.new()
 
 -- | Configuration | --
