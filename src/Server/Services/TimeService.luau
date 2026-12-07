@@ -45,7 +45,7 @@ local TimeService = Knit.CreateService({
 		NightStarted = Knit.CreateSignal(),
 		-- (payload) — the displayed day number advanced
 		DawnAdvanced = Knit.CreateSignal(),
-		-- Replicated phase snapshot ("Day" or "Night") for late joiners
+		-- Replicated phase snapshot for late joiners
 		GetPhaseState = Knit.CreateProperty("Day"),
 	},
 })
