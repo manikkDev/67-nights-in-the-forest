@@ -252,7 +252,7 @@ local function findGroundCFrame(map: Model): CFrame
 		return CFrame.new(result.Position.X, result.Position.Y, result.Position.Z)
 	end
 
-	-- Fallback — use the map pivot
+	-- Fallback — use the map pivot position
 	return pivot
 end
 
