@@ -265,7 +265,7 @@ function SessionRoutingService:RouteParty(partyId: string, hostUserId: number, p
 		return false
 	end
 
-	-- Single-place routing — runs start on this same server, so the party
+	-- Single-place routing — runs start on this server, so the party
 	-- never teleports between places. Wait for every member's profile to
 	-- load, then hand the party to MatchFlowService via LocalPartyReady.
 	task.spawn(function()
