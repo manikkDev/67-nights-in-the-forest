@@ -50,7 +50,7 @@ local RunStateService = Knit.CreateService({
 		RunPhaseChanged = Knit.CreateSignal(),
 		-- ({multiplier, sources}) — run multiplier value/split changed
 		MultiplierChanged = Knit.CreateSignal(),
-		-- Reserved client signal (server uses RunEnding/RunCleaned instead).
+		-- Reserved client signal — the server uses RunEnding and RunCleaned instead.
 		RunEnded = Knit.CreateSignal(),
 	},
 })
