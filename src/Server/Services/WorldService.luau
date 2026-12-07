@@ -345,7 +345,7 @@ local function placeBonfire(map: Model, ground: CFrame): Model?
 		local bonfireBaseOffset = scaledPivot.Position.Y - minY
 		existing:PivotTo(ground * CFrame.new(0, bonfireBaseOffset, 0))
 
-		-- Add a PointLight for night-time visibility when missing
+		-- Add a PointLight for night-time visibility if missing.
 		local lightPart = existing:FindFirstChildWhichIsA("BasePart", true)
 		if lightPart and not lightPart:FindFirstChild("BonfireLight") then
 			local pointLight = Instance.new("PointLight")
