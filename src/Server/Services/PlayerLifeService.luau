@@ -719,7 +719,7 @@ function PlayerLifeService:TryRevive(reviver: Player, target: Player): boolean
 		return false
 	end
 	reviveLocks[target] = true
-	-- Revalidate under the lock. Resource consumption is the final validation
+	-- Revalidate under the lock — resource consumption is the final check
 	-- step, so concurrent prompts can never spend more than one Bandage.
 	if not validRevive(reviver, target) or inventoryService:GetResourceCount(reviver, "Bandage") < 1 then
 		reviveLocks[target] = nil
