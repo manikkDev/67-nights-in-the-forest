@@ -1014,7 +1014,7 @@ function PlayerLifeService:KnitStart()
 
 	RunService.Heartbeat:Connect(function()
 		cleanupInvalidBodyDrags()
-		-- Downed/eliminated bodies stay at 1 HP; external heals or regen
+		-- Downed or eliminated bodies stay at 1 HP; external heals or regen
 		-- ticks are clamped back so nobody recovers while on the ground.
 		for player, state in pairs(lifeStates) do
 			if state == "Downed" or state == "Eliminated" then
