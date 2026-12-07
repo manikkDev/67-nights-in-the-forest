@@ -217,7 +217,7 @@ local function checkRespawn()
 		return
 	end
 
-	-- Respawn missing items across the whole accessible area.
+	-- Respawn missing items across the accessible area.
 	local baseMap = worldService:GetBaseMap()
 	local campfireCFrame = worldService:GetCampfireCFrame()
 	local allGroundParts = worldService:GetAllGroundParts()
