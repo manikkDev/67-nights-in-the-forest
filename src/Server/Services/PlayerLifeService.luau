@@ -246,7 +246,7 @@ local function applyRagdoll(player: Player, character: Model)
 	end
 
 	local data: RagdollData = { character = character, motors = {}, joints = {}, collidable = {} }
-	-- Limbs must collide with the world or the body sinks through the floor.
+	-- Limbs must collide with the world or the body sinks through floor.
 	for _, d in ipairs(character:GetDescendants()) do
 		if d:IsA("BasePart") then
 			data.collidable[d] = d.CanCollide
