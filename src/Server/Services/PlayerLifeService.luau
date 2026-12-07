@@ -956,7 +956,7 @@ function PlayerLifeService:KnitStart()
 
 	runStateService.RunCleaned:Connect(function()
 		for _, player in ipairs(Players:GetPlayers()) do
-			-- Single-place servers also host lobby bystanders — only run
+			-- Single-place servers also host lobby bystanders — only run-scoped
 			-- members (any non-Lobby life state) get reset and respawned.
 			if lifeStates[player] == nil or lifeStates[player] == "Lobby" then
 				continue
