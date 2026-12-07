@@ -209,7 +209,7 @@ local function checkRespawn()
 	end
 	scatteredItems = stillAlive
 
-	-- Count missing piles and respawn them
+	-- Count the missing piles and respawn them
 	local currentLevel = getCurrentLevel()
 	local expectedCount = (currentLevel - 1) * ITEMS_PER_LEVEL
 	local missing = expectedCount - #scatteredItems
