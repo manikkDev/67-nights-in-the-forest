@@ -50,7 +50,7 @@ local OPEN_RANGE = 12
 local OPEN_COOLDOWN = 0.5
 local BASIC_CHEST_COUNT = 6
 local GOLD_CHEST_COUNT = 2
--- Landmarks that receive a nearby chest
+-- Landmarks that get a nearby chest.
 local LANDMARK_NAMES = { "cabin", "Hunters Lodge", "Tower", "Treehouse", "Crashed Plane", "modern-house" }
 
 -- Chest open sound — wooden chest SFX from the Creator Store.
