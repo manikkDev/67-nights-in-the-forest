@@ -78,7 +78,7 @@ local RETREAT_HOLD_TIME = 3
 -- Spawn gating — the owl starts appearing on night 10 at a 35 percent chance
 local OWL_START_DAY = 10
 local OWL_SPAWN_CHANCE = 0.35
--- Perch and fly movement tuning
+-- Perch and fly movement tuning constants
 local PERCH_DURATION_MIN = 8
 local PERCH_DURATION_MAX = 20
 local PERCH_LAND_DISTANCE = 25
