@@ -151,7 +151,7 @@ local function cloneTreeAt(template: Model, placement: CFrame): Model?
 			desc:Destroy()
 		end
 	end
-	-- Anchor every part
+	-- Anchor every part of the model
 	for _, desc in ipairs(clone:GetDescendants()) do
 		if desc:IsA("BasePart") then
 			desc.Anchored = true
