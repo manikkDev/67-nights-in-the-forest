@@ -77,7 +77,7 @@ local function isDummyTree(treeModel: Model): boolean
 			end
 		end
 	end
-	-- Real trees have multiple parts or mesh geometry
+	-- Real trees have multiple parts or mesh geometry.
 	-- Dummy trees are 1-5 simple block-built parts with no meshes
 	if partCount <= 5 and not hasMesh then
 		return true
