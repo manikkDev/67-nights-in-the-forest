@@ -196,7 +196,7 @@ local function scatterTrees()
 		return
 	end
 
-	-- Collect existing buildings and trees to exclude from overlap checks
+	-- Collect existing buildings and trees to exclude from overlap checks.
 	local buildingExclusions = table.clone(allGroundParts)
 	for _, desc in ipairs(baseMap:GetDescendants()) do
 		if desc:IsA("Model") then
