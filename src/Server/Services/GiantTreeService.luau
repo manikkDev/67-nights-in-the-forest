@@ -164,7 +164,7 @@ local function spawnGiantTrees()
 
 		if not placement then
 			-- Fallback to direct random placement without collision checks.
-			-- This ensures we always get trees on the map even if FindPosition is too strict
+			-- This guarantees trees on the map even when FindPosition is too strict
 			local angle = random:NextNumber(0, math.pi * 2)
 			local distance = random:NextNumber(MIN_DISTANCE, maxDistance)
 			local testPos = center + Vector3.new(math.cos(angle) * distance, 0, math.sin(angle) * distance)
