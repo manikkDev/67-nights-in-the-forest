@@ -108,7 +108,7 @@ local function relocateBuildings()
 		return
 	end
 	-- Distribute buildings across the map —
-	-- No buildings near campfire; two sit in the level 1 area but far from it.
+	-- No buildings near campfire — two sit in the level 1 area but far from it.
 	-- The rest spread from level 2 out to the map edge.
 	local level1Radius = WorldProgressionConfig.GetAccessRadius(1)
 	local maxRadius = WorldProgressionConfig.MapRadius - 40
