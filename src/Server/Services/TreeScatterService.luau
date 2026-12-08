@@ -310,7 +310,7 @@ function TreeScatterService:KnitStart()
 	worldService = Knit.GetService("WorldService")
 
 	runStateService.RunStarted:Connect(function()
-		-- Wait for buildings and facilities to be placed
+		-- Wait for buildings and facilities to be placed first
 		task.defer(function()
 			task.wait(0.15)
 			removeDummyTrees()
