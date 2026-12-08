@@ -168,7 +168,7 @@ local function spawnGiantTrees()
 			local angle = random:NextNumber(0, math.pi * 2)
 			local distance = random:NextNumber(MIN_DISTANCE, maxDistance)
 			local testPos = center + Vector3.new(math.cos(angle) * distance, 0, math.sin(angle) * distance)
-			-- Check bounds
+			-- Check the bounds
 			local halfX = TRUNK_FOOTPRINT.X * 0.5
 			local halfZ = TRUNK_FOOTPRINT.Z * 0.5
 			if testPos.X - halfX < bounds.minX or testPos.X + halfX > bounds.maxX
