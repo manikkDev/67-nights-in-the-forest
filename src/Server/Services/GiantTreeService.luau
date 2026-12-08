@@ -37,7 +37,7 @@ local GiantTreeService = Knit.CreateService({
 })
 
 -- | Configuration | --
--- Giant-tree scatter targets — count, scale-up, placement spacing
+-- Giant-tree scatter targets — count, scale-up, spacing
 local GIANT_TREE_COUNT = 20
 local GIANT_TREE_SCALE = 2
 local MIN_DISTANCE = 100
