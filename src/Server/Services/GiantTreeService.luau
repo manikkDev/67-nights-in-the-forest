@@ -184,7 +184,7 @@ local function spawnGiantTrees()
 		end
 
 		if placement then
-			-- Calculate bottom offset using GetBoundingBox correctly
+			-- Calculate the bottom offset using GetBoundingBox correctly
 			local bboxCFrame, bboxSize = giantTree:GetBoundingBox()
 			local modelBottomY = bboxCFrame.Position.Y - bboxSize.Y * 0.5
 			local pivotY = giantTree:GetPivot().Position.Y
