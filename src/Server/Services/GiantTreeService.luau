@@ -80,7 +80,7 @@ local function createGiantTree(template: Model): Model?
 	clone.Name = "GiantTree"
 	clone:SetAttribute("IsGiantTree", true)
 
-	-- Scale the model 2x by resizing each part
+	-- Scale the model 2x by resizing every part
 	-- ScaleTo is not available in every Roblox version, so resize manually
 	for _, desc in ipairs(clone:GetDescendants()) do
 		if desc:IsA("BasePart") then
