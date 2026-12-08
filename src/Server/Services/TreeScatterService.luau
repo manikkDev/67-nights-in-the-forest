@@ -271,7 +271,7 @@ local function scatterTrees()
 
 	print(("[TreeScatterService] Scattered %d trees across the map"):format(spawned))
 
-	-- Re-register the trees so HarvestService picks up the new ones
+	-- Re-register the trees so HarvestService picks up new ones.
 	local harvestService = Knit.GetService("HarvestService")
 	if harvestService and harvestService.RegisterNewTrees then
 		harvestService:RegisterNewTrees()
