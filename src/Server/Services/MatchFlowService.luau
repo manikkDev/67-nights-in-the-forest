@@ -99,7 +99,7 @@ local spawnService: any = nil
 local timeService: any = nil
 local runStateService: any = nil
 local sessionRoutingService: any = nil
--- Session lookup indexes (by member, by queue pad) plus the request rate limit
+-- Session lookup indexes (by member, queue pad) plus the request rate limit
 local sessionsByPlayer: { [Player]: Session } = {}
 local sessionsByQueue: { [string]: Session } = {}
 local lastRequestAt: { [Player]: number } = {}
