@@ -45,7 +45,7 @@ local OwlService = Knit.CreateService({
 	Client = {
 		-- () — the owl spawned for the night.
 		OwlActive = Knit.CreateSignal(),
-		-- (meter) — freeze-detection meter value while watching a player
+		-- (meter) — freeze-detection meter value while watching a player.
 		OwlDetection = Knit.CreateSignal(),
 		-- (position) — owl screamed (detection filled); SFX/banner hook
 		OwlScream = Knit.CreateSignal(),
