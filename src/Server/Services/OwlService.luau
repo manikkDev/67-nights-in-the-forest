@@ -49,7 +49,7 @@ local OwlService = Knit.CreateService({
 		OwlDetection = Knit.CreateSignal(),
 		-- (position) — owl screamed (detection filled); SFX/banner hook.
 		OwlScream = Knit.CreateSignal(),
-		-- (position) — owl made contact with a player
+		-- (position) — owl made contact with a player.
 		OwlContact = Knit.CreateSignal(),
 		-- (position, duration) — flashlight stun applied
 		OwlStunned = Knit.CreateSignal(),
