@@ -1584,8 +1584,8 @@ function RescueService:KnitStart()
 	animalAIService = Knit.GetService("AnimalAIService")
 	playerLifeService = Knit.GetService("PlayerLifeService")
 
-	-- Build shared portrait templates once so both the physical board and
-	-- the client map UI can clone them from ReplicatedStorage.
+	-- Build shared portrait templates once so both the physical board
+	-- and the client map UI can clone them from ReplicatedStorage..
 	for _, rescueId in ipairs(CAVE_ORDER) do
 		local template = createPortraitTemplate(rescueId)
 		if template then
