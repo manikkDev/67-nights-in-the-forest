@@ -1594,7 +1594,7 @@ function RescueService:KnitStart()
 	end
 
 	runStateService.RunStarted:Connect(function(runId)
-		-- Wait one frame so buildings and facilities are placed and reserved first
+		-- Wait one frame so buildings and facilities are placed and reserved first.
 		task.defer(function()
 			if not runStateService:IsCurrentRun(runId) then
 				return
