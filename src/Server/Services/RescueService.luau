@@ -1368,7 +1368,7 @@ function RescueService:TryCarryChild(player: Player, caveId: string): boolean
 	end
 	local character = player.Character
 	local playerRoot = character and character:FindFirstChild("HumanoidRootPart")
-	-- Search recursively for the child's root part
+	-- Search recursively for the child's root part.
 	local childRoot = record.child:FindFirstChild("HumanoidRootPart")
 	if not childRoot then
 		childRoot = record.child:FindFirstChildWhichIsA("BasePart", true)
