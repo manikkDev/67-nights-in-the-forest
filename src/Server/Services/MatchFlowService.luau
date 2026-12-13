@@ -61,8 +61,8 @@ local MatchFlowService = Knit.CreateService({
 	},
 })
 
--- Session lifecycle — Lobby (idle) to Waiting (party forming) to
--- Countdown to Story to Day1 reveal to InGame.
+-- Session lifecycle — Lobby (idle) to Waiting (party forming),
+-- then Countdown to Story to Day1 reveal to InGame.
 export type FlowState = "Lobby" | "Waiting" | "Countdown" | "Story" | "Day1" | "InGame"
 
 -- The queued party run — members, timing, routing state.
