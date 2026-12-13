@@ -1381,7 +1381,7 @@ function RescueService:TryCarryChild(player: Player, caveId: string): boolean
 		return false
 	end
 
-	-- Unequip any held tool so the child can be carried
+	-- Unequip any held tool so the child can be carried.
 	local heldTool = character:FindFirstChildOfClass("Tool")
 	if heldTool then
 		heldTool.Parent = player:FindFirstChild("Backpack") or character
