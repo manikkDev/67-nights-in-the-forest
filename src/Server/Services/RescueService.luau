@@ -1628,8 +1628,8 @@ function RescueService:KnitStart()
 		carriedBy = {}
 		keyOwners = {}
 		wanderingKids = {}
-		-- Don't destroy the board model — it lives in Workspace.Boards
-		-- so the user can reposition it in Studio. Just nil references.
+		-- Do not destroy the board model — it lives in Workspace.Boards
+		-- so the user can reposition it in Studio. Just nil references..
 		posterBoard = nil
 		posterSlots = {}
 		exclamationPart = nil
