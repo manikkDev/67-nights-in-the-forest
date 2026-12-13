@@ -43,7 +43,7 @@ local CombatTargetRegistry = require(script.Parent.Parent.CombatTargetRegistry)
 local OwlService = Knit.CreateService({
 	Name = "OwlService",
 	Client = {
-		-- () — the owl spawned for the night
+		-- () — the owl spawned for the night.
 		OwlActive = Knit.CreateSignal(),
 		-- (meter) — freeze-detection meter value while watching a player
 		OwlDetection = Knit.CreateSignal(),
