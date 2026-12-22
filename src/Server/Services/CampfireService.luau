@@ -71,11 +71,11 @@ end
 if not CampfireService.Client then
 	CampfireService.Client = {}
 end
--- Fuel, maxFuel, fraction, and isLit pushed on every change.
+-- Fuel, maxFuel, fraction, and isLit pushed on every fuel change..
 if not CampfireService.Client.FuelChanged then
 	CampfireService.Client.FuelChanged = Knit.CreateSignal()
 end
--- Level, progress, requirement, and levelFraction pushed on every change.
+-- Level, progress, requirement, and levelFraction pushed on every fuel change.
 if not CampfireService.Client.LevelChanged then
 	CampfireService.Client.LevelChanged = Knit.CreateSignal()
 end
