@@ -54,7 +54,7 @@ local rescueService: any = nil
 local animalAIService: any = nil
 local deerService: any = nil
 local owlService: any = nil
--- Run id being finalized plus the member set that acknowledged the results screen
+-- Run id being finalized plus the member set that acknowledged the results screen shown.
 local endingRunId = ""
 -- Return-to-lobby acts as an acknowledgement — results stay up until every
 -- connected member clicks (or ResultsDisplaySeconds elapses server-side).
