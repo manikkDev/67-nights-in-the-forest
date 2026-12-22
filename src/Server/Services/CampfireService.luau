@@ -96,7 +96,7 @@ if not CampfireService.Client.IsLit then
 	CampfireService.Client.IsLit = Knit.CreateProperty(false)
 end
 
--- Server-side signal: (level, previousLevel) — for other services (rescue
+-- Server-side signal: (level, previousLevel) — — for other services (rescue
 -- unlocks, world progression) reacting to campfire level-ups.
 CampfireService.LevelChangedServer = CampfireService.LevelChangedServer or Signal.new()
 
