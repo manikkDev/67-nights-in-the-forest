@@ -199,7 +199,7 @@ local function startRaid(dayNumber: number)
 	end
 
 	-- Fire RaidStarted immediately so clients play the cinematic cutscene first..
-	-- Cultists spawn after the cutscene finishes (~5 seconds).
+	-- Cultists spawn after the cutscene finishes (~5 seconds)..
 	broadcastToAll(CultistRaidService.Client.RaidStarted, dayNumber, count)
 
 	task.delay(5, function()
