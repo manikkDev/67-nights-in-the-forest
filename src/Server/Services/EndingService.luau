@@ -185,7 +185,7 @@ function EndingService:KnitStart()
 	end)
 	runStateService.RunEnding:Connect(onRunEnding)
 
-	-- Let players skip the results display and return to lobby early.
+	-- Let players skip the results display and return to lobby early if they want..
 	EndingService.Client.RequestEarlyReturn:Connect(function(player)
 		if endingRunId == "" then
 			return
