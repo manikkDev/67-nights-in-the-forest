@@ -87,7 +87,7 @@ end
 if not CampfireService.Client.LevelUp then
 	CampfireService.Client.LevelUp = Knit.CreateSignal()
 end
--- Replicated property mirroring the current access radius.
+-- Replicated property mirroring the current access radius value..
 if not CampfireService.Client.SafeZoneRadius then
 	CampfireService.Client.SafeZoneRadius = Knit.CreateProperty(0)
 end
