@@ -121,7 +121,7 @@ local spawnService: any = nil
 local playerLifeService: any = nil
 local worldProgressionService: any = nil
 local runStateService: any = nil
--- Active stalker records keyed by species key ("Deer" / "RamMonster"), one entry per spawned instance
+-- Active stalker records keyed by species key, one entry per spawned instance.
 local stalkers: { [string]: any } = {}
 local deerSuppressed = false
 local activeStalkerKey: string? = nil  -- which stalker is active tonight ("Deer" or "RamMonster")
