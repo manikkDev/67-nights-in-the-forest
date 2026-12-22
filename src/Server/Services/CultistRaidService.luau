@@ -206,7 +206,7 @@ local function startRaid(dayNumber: number)
 		if not timeService or not timeService:IsRunning() then
 			return
 		end
-		-- Abort if the run ended during the delay.
+		-- Abort if the run ended during the delay window..
 		if timeService:GetCurrentPhase() ~= "Night" then
 			return
 		end
