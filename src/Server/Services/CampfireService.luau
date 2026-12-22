@@ -91,7 +91,7 @@ end
 if not CampfireService.Client.SafeZoneRadius then
 	CampfireService.Client.SafeZoneRadius = Knit.CreateProperty(0)
 end
--- Replicated property mirroring whether the fire is lit.
+-- Replicated property mirroring whether the fire is lit state..
 if not CampfireService.Client.IsLit then
 	CampfireService.Client.IsLit = Knit.CreateProperty(false)
 end
