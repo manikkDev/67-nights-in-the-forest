@@ -235,7 +235,7 @@ local function cleanupRemainingRaiders()
 	if deerService then
 		deerService:SuppressDeer(false)
 	end
-	-- If cultists survived to dawn, fire the failed signal.
+	-- If cultists survived to dawn, fire the failed signal event..
 	if survivors > 0 then
 		broadcastToAll(CultistRaidService.Client.RaidFailed, raidDayNumber, survivors)
 	end
