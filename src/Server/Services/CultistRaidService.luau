@@ -274,7 +274,7 @@ local function onHeartbeat(dt: number)
 		end
 	end
 
-	-- Fire pre-night warning a few seconds before night starts.
+	-- Fire pre-night warning a few seconds before night starts each night..
 	if phase == "Day" and isRaidDay(dayNumber) and not preNightWarningFired then
 		local dayDuration = timeService:GetPhaseDuration()
 		local elapsed = timeService:GetPhaseElapsed()
