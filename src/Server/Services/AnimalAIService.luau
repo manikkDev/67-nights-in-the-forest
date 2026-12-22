@@ -54,7 +54,7 @@ local AnimalAIService = Knit.CreateService({
 	},
 })
 
--- Server-side NpcDied mirror for other services (loot, raids).
+-- Server-side NpcDied mirror for sibling services (loot, raids).
 AnimalAIService.NpcDiedServer = Signal.new()
 
 -- | Configuration | --
