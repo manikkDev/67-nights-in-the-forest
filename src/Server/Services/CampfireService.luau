@@ -101,7 +101,7 @@ end
 CampfireService.LevelChangedServer = CampfireService.LevelChangedServer or Signal.new()
 
 -- | Configuration | --
--- Feeding rules and wood handling
+-- Feeding rules and wood handling rules.
 local FEED_RANGE = 10
 local FEED_COOLDOWN = 1
 local WOOD_FUEL_VALUE = 25
