@@ -231,7 +231,7 @@ local function cleanupRemainingRaiders()
 	end
 	raidCultists = {}
 	raidActive = false
-	-- Re-enable the Deer stalker now that the raid is over.
+	-- Re-enable the Deer stalker now that the raid is over..
 	if deerService then
 		deerService:SuppressDeer(false)
 	end
