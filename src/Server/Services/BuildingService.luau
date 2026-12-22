@@ -53,7 +53,7 @@ local BuildingService = Knit.CreateService({
 })
 
 -- | Configuration | --
--- Placement throttle timings plus interact reach distance
+-- Placement throttle timings plus interact reach distance constants.
 local PLACE_COOLDOWN = 0.2
 local INTERACT_RANGE = 12
 -- Structure behaviours — farm cycles, yield, trap damage
