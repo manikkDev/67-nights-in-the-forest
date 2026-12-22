@@ -198,7 +198,7 @@ local function startRaid(dayNumber: number)
 		deerService:SuppressDeer(true)
 	end
 
-	-- Fire RaidStarted immediately so clients play the cinematic cutscene.
+	-- Fire RaidStarted immediately so clients play the cinematic cutscene first..
 	-- Cultists spawn after the cutscene finishes (~5 seconds).
 	broadcastToAll(CultistRaidService.Client.RaidStarted, dayNumber, count)
 
