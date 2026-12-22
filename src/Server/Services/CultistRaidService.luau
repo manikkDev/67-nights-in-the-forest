@@ -192,7 +192,7 @@ local function startRaid(dayNumber: number)
 	preNightWarningFired = false
 	local count = computeRaidSize(dayNumber)
 
-	-- Suppress the Deer stalker during cultist raids so only cultists
+	-- Suppress the Deer stalker during cultist raids so only cultists spawn.
 	-- are present as hostile NPCs.
 	if deerService then
 		deerService:SuppressDeer(true)
