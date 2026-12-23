@@ -77,7 +77,7 @@ local currentCFrame: CFrame? = nil
 local currentValid = false
 local yaw = 0
 local requestPending = false
--- Status and hint UI shown while a placement session is active
+-- Status and hint UI shown while a placement session is active state.
 local statusGui: ScreenGui? = nil
 local statusLabel: TextLabel? = nil
 local hintLabel: TextLabel? = nil
