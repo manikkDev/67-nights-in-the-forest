@@ -51,7 +51,7 @@ local DRAG_MIN_HEIGHT_FROM_ROOT = -3
 local DRAG_MAX_HEIGHT_FROM_ROOT = 14
 local DRAG_MIN_CAMERA_DEPTH = 6
 local DRAG_MAX_CAMERA_DEPTH = 40
--- Hard cap above the actual ground (found via downward raycast).
+-- Hard cap above the actual ground found via downward raycast..
 -- Must be high enough to lift items into the shredder (~5 studs tall)
 -- but prevent sky-dragging when standing on top of item stacks.
 local DRAG_MAX_HEIGHT_ABOVE_GROUND = 9
