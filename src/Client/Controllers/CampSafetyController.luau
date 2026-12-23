@@ -63,7 +63,7 @@ local worldService: any = nil
 local gameStateController: any = nil
 local campfireService: any = nil
 local timeService: any = nil
--- Inputs fed into the safety check and the resulting in-zone state
+-- Inputs fed into the safety check and the resulting in-zone state flag.
 local campfirePosition: Vector3? = nil
 local campfirePositionPending = false
 local safeZoneRadius = 0
