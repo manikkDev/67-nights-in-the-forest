@@ -65,7 +65,7 @@ local statusLabel: TextLabel? = nil
 local warningLabel: TextLabel? = nil
 local hasFuelState = false
 
--- Level-up banner widgets shown briefly after each campfire upgrade
+-- Level-up banner widgets shown briefly after each campfire level upgrade.
 local levelUpGui: ScreenGui? = nil
 local levelUpBanner: Frame? = nil
 local levelUpBackground: Frame? = nil
