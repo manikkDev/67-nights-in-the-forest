@@ -42,7 +42,7 @@ local DeerController = Knit.CreateController({
 -- Per-stalker animation state — model, loaded tracks, Motor6D transform map.
 -- { [stalkerKey] = { model = Model, tracks = { [name] = track }, motorMap = {...} } }
 local stalkerData: { [string]: any } = {}
--- Heartbeat driving the per-frame Motor6D pose updates
+-- Heartbeat driving the per-frame Motor6D pose update loop.
 local heartbeatConnection: RBXScriptConnection? = nil
 
 -- // CLIENT-SIDE KEYFRAME SEQUENCE PLAYER // --
