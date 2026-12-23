@@ -134,7 +134,7 @@ local function buildStatusUi()
 	corner.CornerRadius = UDim.new(0, 10)
 	corner.Parent = label
 
-	-- Persistent hint label (above the status, shows controls)
+	-- Persistent hint label above the status, shows controls.
 	local hint = Instance.new("TextLabel")
 	hint.AnchorPoint = Vector2.new(0.5, 1)
 	hint.Position = UDim2.new(0.5, 0, 1, -165)
