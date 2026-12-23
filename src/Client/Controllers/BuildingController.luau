@@ -112,7 +112,7 @@ local function buildStatusUi()
 	screenGui.Parent = Players.LocalPlayer:WaitForChild("PlayerGui")
 	statusGui = screenGui
 
-	-- Main status label (bottom center)
+	-- Main status label at bottom center.
 	local label = Instance.new("TextLabel")
 	label.AnchorPoint = Vector2.new(0.5, 1)
 	label.Position = UDim2.new(0.5, 0, 1, -100)
