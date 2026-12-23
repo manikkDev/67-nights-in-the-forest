@@ -54,7 +54,7 @@ local NIGHT_VISIBILITY_BRIGHTNESS = 0.5
 local NIGHT_VISIBILITY_RANGE = 38
 
 -- | State Management | --
--- Handles for the safe-zone glow effect and the out-of-zone warning UI
+-- Handles for the safe-zone glow effect and the out-of-zone warning UI widgets.
 local colorCorrection: ColorCorrectionEffect? = nil
 local warningGui: ScreenGui? = nil
 local warningLabel: TextLabel? = nil
