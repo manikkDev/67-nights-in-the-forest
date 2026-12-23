@@ -39,7 +39,7 @@ local CarryController = Knit.CreateController({
 })
 
 -- | Configuration | --
--- Rules deciding what counts as a pickup target
+-- Rules deciding what counts as a pickup target here.
 local PICKUP_KEY = Enum.KeyCode.F
 local PICKUP_RANGE = 12
 local PICKUP_COOLDOWN = 0.2
@@ -216,7 +216,7 @@ local function isMouseOverGui(): boolean
 end
 
 --[[
-    @summary  Check whether the player is close enough to the pickup target.
+    @summary  Check whether the player is close enough to the pickup target here.
     @param    model  Model  -- the hovered pickup model
     @returns  boolean
 ]]
