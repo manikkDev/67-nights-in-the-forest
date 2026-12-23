@@ -49,7 +49,7 @@ local COLOR = {
 	Hairline = Color3.fromRGB(80, 80, 95),
 	Stroke = Color3.fromRGB(70, 70, 85),
 	StrokeTransparency = 0.5,
-	-- Card states
+	-- Card states for recipes.
 	CardAffordable = Color3.fromRGB(42, 52, 62),
 	CardAffordableHover = Color3.fromRGB(52, 64, 76),
 	CardCantAfford = Color3.fromRGB(52, 42, 42),
