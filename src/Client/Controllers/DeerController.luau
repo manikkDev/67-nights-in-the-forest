@@ -199,7 +199,7 @@ local function tickCustomTrack(track, dt)
 		else
 			track.playhead = track.length
 			track._isPlaying = false
-			-- Reset transforms for this track's poses
+			-- Reset transforms for this track poses on stop.
 			local lastKf = track.keyframes[#track.keyframes]
 			for poseName, _ in pairs(lastKf.poses) do
 				local motor = track.motorMap[poseName]
