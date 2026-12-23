@@ -55,11 +55,11 @@ local COLOR = {
 	CardCantAfford = Color3.fromRGB(52, 42, 42),
 	CardTierLocked = Color3.fromRGB(40, 40, 48),
 	CardCapReached = Color3.fromRGB(42, 48, 42),
-	-- Text
-	TextPrimary = Color3.fromRGB(240, 240, 245),
-	TextMuted = Color3.fromRGB(170, 170, 185),
-	TextDim = Color3.fromRGB(140, 140, 150),
-	TextDimmer = Color3.fromRGB(110, 110, 120),
+	-- Text styling.
+	Text styling.Primary = Color3.fromRGB(240, 240, 245),
+	Text styling.Muted = Color3.fromRGB(170, 170, 185),
+	Text styling.Dim = Color3.fromRGB(140, 140, 150),
+	Text styling.Dimmer = Color3.fromRGB(110, 110, 120),
 	-- Status
 	StatusAmber = Color3.fromRGB(200, 160, 80),
 	StatusGreen = Color3.fromRGB(100, 200, 120),
@@ -87,28 +87,28 @@ local craftingService: any = nil
 -- Bench UI handles plus the last state snapshot pushed by CraftingService
 local gui: ScreenGui? = nil
 local _panel: Frame? = nil
-local titleLabel: TextLabel? = nil
-local resourcesLabel: TextLabel? = nil
+local titleLabel: Text styling.Label? = nil
+local resourcesLabel: Text styling.Label? = nil
 local _listFrame: ScrollingFrame? = nil
-local buttons: { [string]: TextButton } = {}
+local buttons: { [string]: Text styling.Button } = {}
 local currentState: { tier: number, resources: { [string]: number }, recipeCounts: { [string]: number }, unlocks: { [string]: boolean } } = { tier = 1, resources = {}, recipeCounts = {}, unlocks = {} }
 local requestPending = false
 
 -- Confirmation dialog state tracking the pending destructive action
 local confirmOverlay: Frame? = nil
 local confirmCard: Frame? = nil
-local confirmTitle: TextLabel? = nil
-local confirmDesc: TextLabel? = nil
-local confirmCost: TextLabel? = nil
-local confirmButton: TextButton? = nil
-local cancelButton: TextButton? = nil
+local confirmTitle: Text styling.Label? = nil
+local confirmDesc: Text styling.Label? = nil
+local confirmCost: Text styling.Label? = nil
+local confirmButton: Text styling.Button? = nil
+local cancelButton: Text styling.Button? = nil
 local pendingRecipeId: string? = nil
 
 -- Transient notification state (queued toasts and timers)
 local notifGui: ScreenGui? = nil
 local notifBanner: Frame? = nil
-local notifTitle: TextLabel? = nil
-local notifSubtitle: TextLabel? = nil
+local notifTitle: Text styling.Label? = nil
+local notifSubtitle: Text styling.Label? = nil
 local notifStroke: UIStroke? = nil
 local notifThread: thread? = nil
 
@@ -165,10 +165,10 @@ end
 ]]
 local function refreshDisplay()
 	if titleLabel then
-		titleLabel.Text = "CRAFTING BENCH  •  TIER " .. tostring(currentState.tier)
+		titleLabel.Text styling. = "CRAFTING BENCH  •  TIER " .. tostring(currentState.tier)
 	end
 	if resourcesLabel then
-		resourcesLabel.Text = string.format(
+		resourcesLabel.Text styling. = string.format(
 			"Wooden Sheets: %d    Scrap: %d    Cultist Gems: %d",
 			currentState.resources.WoodenSheet or 0,
 			currentState.resources.Scrap or 0,
@@ -196,31 +196,31 @@ local function refreshDisplay()
 		end
 
 		-- Update the status label on the card
-		local statusLabel = button:FindFirstChild("RecipeStatus") :: TextLabel?
+		local statusLabel = button:FindFirstChild("RecipeStatus") :: Text styling.Label?
 		if statusLabel then
 			if tierLocked then
-				statusLabel.Text = "Tier " .. tostring(recipe.Tier)
-				statusLabel.TextColor3 = COLOR.StatusAmber
+				statusLabel.Text styling. = "Tier " .. tostring(recipe.Tier)
+				statusLabel.Text styling.Color3 = COLOR.StatusAmber
 			elseif capReached then
-				statusLabel.Text = "Built"
-				statusLabel.TextColor3 = COLOR.StatusGreen
+				statusLabel.Text styling. = "Built"
+				statusLabel.Text styling.Color3 = COLOR.StatusGreen
 			elseif not affordable then
-				statusLabel.Text = "Need resources"
-				statusLabel.TextColor3 = COLOR.StatusRed
+				statusLabel.Text styling. = "Need resources"
+				statusLabel.Text styling.Color3 = COLOR.StatusRed
 			else
-				statusLabel.Text = ""
+				statusLabel.Text styling. = ""
 			end
 		end
 
 		-- Dim the name/cost text when unavailable
-		local nameLabel = button:FindFirstChild("RecipeName") :: TextLabel?
-		local costLabel = button:FindFirstChild("RecipeCost") :: TextLabel?
+		local nameLabel = button:FindFirstChild("RecipeName") :: Text styling.Label?
+		local costLabel = button:FindFirstChild("RecipeCost") :: Text styling.Label?
 		local available = not tierLocked and not capReached and affordable
 		if nameLabel then
-			nameLabel.TextColor3 = if available then COLOR.TextPrimary else COLOR.TextDim
+			nameLabel.Text styling.Color3 = if available then COLOR.TextPrimary else COLOR.TextDim
 		end
 		if costLabel then
-			costLabel.TextColor3 = if available then COLOR.TextMuted else COLOR.TextDimmer
+			costLabel.Text styling.Color3 = if available then COLOR.TextMuted else COLOR.TextDimmer
 		end
 	end
 end
@@ -241,9 +241,9 @@ local function showNotification(title: string, subtitle: string, accent: Color3)
 		notifThread = nil
 	end
 
-	notifTitle.Text = title
-	notifSubtitle.Text = subtitle
-	notifTitle.TextColor3 = accent
+	notifTitle.Text styling. = title
+	notifSubtitle.Text styling. = subtitle
+	notifTitle.Text styling.Color3 = accent
 	notifStroke.Color = accent
 
 	-- Start hidden, positioned above center
@@ -254,8 +254,8 @@ local function showNotification(title: string, subtitle: string, accent: Color3)
 	-- Animate in
 	local inTweens = {
 		TweenService:Create(notifBanner, TWEEN_NOTIF_IN, { Position = UDim2.new(0.5, 0, 0.5, -30) }),
-		TweenService:Create(notifTitle, TWEEN_NOTIF_IN, { TextTransparency = 0 }),
-		TweenService:Create(notifSubtitle, TWEEN_NOTIF_IN, { TextTransparency = 0 }),
+		TweenService:Create(notifTitle, TWEEN_NOTIF_IN, { Text styling.Transparency = 0 }),
+		TweenService:Create(notifSubtitle, TWEEN_NOTIF_IN, { Text styling.Transparency = 0 }),
 		TweenService:Create(notifStroke, TWEEN_NOTIF_IN, { Transparency = 0.3 }),
 	}
 	for _, tween in ipairs(inTweens) do
@@ -268,8 +268,8 @@ local function showNotification(title: string, subtitle: string, accent: Color3)
 		-- Animate out
 		local outTweens = {
 			TweenService:Create(notifBanner, TWEEN_NOTIF_OUT, { Position = UDim2.new(0.5, 0, 0.5, -100) }),
-			TweenService:Create(notifTitle, TWEEN_NOTIF_OUT, { TextTransparency = 1 }),
-			TweenService:Create(notifSubtitle, TWEEN_NOTIF_OUT, { TextTransparency = 1 }),
+			TweenService:Create(notifTitle, TWEEN_NOTIF_OUT, { Text styling.Transparency = 1 }),
+			TweenService:Create(notifSubtitle, TWEEN_NOTIF_OUT, { Text styling.Transparency = 1 }),
 			TweenService:Create(notifStroke, TWEEN_NOTIF_OUT, { Transparency = 1 }),
 		}
 		for _, tween in ipairs(outTweens) do
@@ -328,7 +328,7 @@ local function requestCraft(recipeId: string)
 				end
 			end
 		elseif typeof(result) == "table" and result.ok ~= true and resourcesLabel then
-			resourcesLabel.Text = "Cannot craft: " .. tostring(result.code)
+			resourcesLabel.Text styling. = "Cannot craft: " .. tostring(result.code)
 		end
 		craftingService:GetBenchState():andThen(function(snapshot)
 			if typeof(snapshot) == "table" then
@@ -339,7 +339,7 @@ local function requestCraft(recipeId: string)
 	end):catch(function()
 		requestPending = false
 		if resourcesLabel then
-			resourcesLabel.Text = "Crafting request failed"
+			resourcesLabel.Text styling. = "Crafting request failed"
 		end
 		refreshDisplay()
 	end)
@@ -355,9 +355,9 @@ local function showConfirmDialog(recipeId: string)
 		return
 	end
 	pendingRecipeId = recipeId
-	confirmTitle.Text = recipe.DisplayName
-	confirmDesc.Text = recipe.Description
-	confirmCost.Text = "Cost: " .. formatCost(recipe.Cost)
+	confirmTitle.Text styling. = recipe.DisplayName
+	confirmDesc.Text styling. = recipe.Description
+	confirmCost.Text styling. = "Cost: " .. formatCost(recipe.Cost)
 	confirmOverlay.Visible = true
 end
 
@@ -419,37 +419,37 @@ local function buildNotifGui()
 	stroke.Parent = banner
 	notifStroke = stroke
 
-	local title = Instance.new("TextLabel")
+	local title = Instance.new("Text styling.Label")
 	title.Name = "Title"
 	title.AnchorPoint = Vector2.new(0.5, 0)
 	title.Position = UDim2.new(0.5, 0, 0, 12)
 	title.Size = UDim2.new(1, -24, 0, 28)
 	title.BackgroundTransparency = 1
 	title.Font = Enum.Font.GothamBlack
-	title.TextColor3 = COLOR.NotifUpgrade
-	title.TextSize = 18
-	title.TextTransparency = 1
-	title.TextStrokeColor3 = Color3.fromRGB(0, 0, 0)
-	title.TextStrokeTransparency = 0.3
-	title.TextXAlignment = Enum.TextXAlignment.Center
-	title.TextYAlignment = Enum.TextYAlignment.Center
+	title.Text styling.Color3 = COLOR.NotifUpgrade
+	title.Text styling.Size = 18
+	title.Text styling.Transparency = 1
+	title.Text styling.StrokeColor3 = Color3.fromRGB(0, 0, 0)
+	title.Text styling.StrokeTransparency = 0.3
+	title.Text styling.XAlignment = Enum.TextXAlignment.Center
+	title.Text styling.YAlignment = Enum.TextYAlignment.Center
 	title.Parent = banner
 	notifTitle = title
 
-	local subtitle = Instance.new("TextLabel")
+	local subtitle = Instance.new("Text styling.Label")
 	subtitle.Name = "Subtitle"
 	subtitle.AnchorPoint = Vector2.new(0.5, 0)
 	subtitle.Position = UDim2.new(0.5, 0, 0, 42)
 	subtitle.Size = UDim2.new(1, -24, 0, 20)
 	subtitle.BackgroundTransparency = 1
 	subtitle.Font = Enum.Font.GothamBold
-	subtitle.TextColor3 = COLOR.TextMuted
-	subtitle.TextSize = 14
-	subtitle.TextTransparency = 1
-	subtitle.TextStrokeColor3 = Color3.fromRGB(0, 0, 0)
-	subtitle.TextStrokeTransparency = 0.4
-	subtitle.TextXAlignment = Enum.TextXAlignment.Center
-	subtitle.TextYAlignment = Enum.TextYAlignment.Center
+	subtitle.Text styling.Color3 = COLOR.TextMuted
+	subtitle.Text styling.Size = 14
+	subtitle.Text styling.Transparency = 1
+	subtitle.Text styling.StrokeColor3 = Color3.fromRGB(0, 0, 0)
+	subtitle.Text styling.StrokeTransparency = 0.4
+	subtitle.Text styling.XAlignment = Enum.TextXAlignment.Center
+	subtitle.Text styling.YAlignment = Enum.TextYAlignment.Center
 	subtitle.Parent = banner
 	notifSubtitle = subtitle
 end
@@ -495,59 +495,59 @@ local function buildConfirmDialog(panelFrame: Frame)
 	cardStroke.Parent = card
 
 	-- Title
-	local title = Instance.new("TextLabel")
+	local title = Instance.new("Text styling.Label")
 	title.Name = "ConfirmTitle"
 	title.Position = UDim2.new(0, 16, 0, 14)
 	title.Size = UDim2.new(1, -32, 0, 26)
 	title.BackgroundTransparency = 1
 	title.Font = Enum.Font.GothamBlack
-	title.TextColor3 = COLOR.TextPrimary
-	title.TextSize = 18
-	title.TextStrokeColor3 = Color3.fromRGB(0, 0, 0)
-	title.TextStrokeTransparency = 0.3
-	title.TextXAlignment = Enum.TextXAlignment.Center
-	title.TextYAlignment = Enum.TextYAlignment.Center
+	title.Text styling.Color3 = COLOR.TextPrimary
+	title.Text styling.Size = 18
+	title.Text styling.StrokeColor3 = Color3.fromRGB(0, 0, 0)
+	title.Text styling.StrokeTransparency = 0.3
+	title.Text styling.XAlignment = Enum.TextXAlignment.Center
+	title.Text styling.YAlignment = Enum.TextYAlignment.Center
 	title.ZIndex = 12
 	title.Parent = card
 	confirmTitle = title
 
 	-- Description
-	local desc = Instance.new("TextLabel")
+	local desc = Instance.new("Text styling.Label")
 	desc.Name = "ConfirmDesc"
 	desc.Position = UDim2.new(0, 16, 0, 44)
 	desc.Size = UDim2.new(1, -32, 0, 32)
 	desc.BackgroundTransparency = 1
 	desc.Font = Enum.Font.GothamBold
-	desc.TextColor3 = COLOR.TextMuted
-	desc.TextSize = 14
-	desc.TextWrapped = true
-	desc.TextStrokeColor3 = Color3.fromRGB(0, 0, 0)
-	desc.TextStrokeTransparency = 0.4
-	desc.TextXAlignment = Enum.TextXAlignment.Center
-	desc.TextYAlignment = Enum.TextYAlignment.Center
+	desc.Text styling.Color3 = COLOR.TextMuted
+	desc.Text styling.Size = 14
+	desc.Text styling.Wrapped = true
+	desc.Text styling.StrokeColor3 = Color3.fromRGB(0, 0, 0)
+	desc.Text styling.StrokeTransparency = 0.4
+	desc.Text styling.XAlignment = Enum.TextXAlignment.Center
+	desc.Text styling.YAlignment = Enum.TextYAlignment.Center
 	desc.ZIndex = 12
 	desc.Parent = card
 	confirmDesc = desc
 
 	-- Cost
-	local cost = Instance.new("TextLabel")
+	local cost = Instance.new("Text styling.Label")
 	cost.Name = "ConfirmCost"
 	cost.Position = UDim2.new(0, 16, 0, 80)
 	cost.Size = UDim2.new(1, -32, 0, 22)
 	cost.BackgroundTransparency = 1
 	cost.Font = Enum.Font.GothamBold
-	cost.TextColor3 = COLOR.StatusAmber
-	cost.TextSize = 14
-	cost.TextStrokeColor3 = Color3.fromRGB(0, 0, 0)
-	cost.TextStrokeTransparency = 0.3
-	cost.TextXAlignment = Enum.TextXAlignment.Center
-	cost.TextYAlignment = Enum.TextYAlignment.Center
+	cost.Text styling.Color3 = COLOR.StatusAmber
+	cost.Text styling.Size = 14
+	cost.Text styling.StrokeColor3 = Color3.fromRGB(0, 0, 0)
+	cost.Text styling.StrokeTransparency = 0.3
+	cost.Text styling.XAlignment = Enum.TextXAlignment.Center
+	cost.Text styling.YAlignment = Enum.TextYAlignment.Center
 	cost.ZIndex = 12
 	cost.Parent = card
 	confirmCost = cost
 
 	-- Confirm button (green)
-	local confirm = Instance.new("TextButton")
+	local confirm = Instance.new("Text styling.Button")
 	confirm.Name = "ConfirmBtn"
 	confirm.AnchorPoint = Vector2.new(1, 0)
 	confirm.Position = UDim2.new(0.5, -6, 1, -48)
@@ -557,11 +557,11 @@ local function buildConfirmDialog(panelFrame: Frame)
 	confirm.BorderSizePixel = 0
 	confirm.AutoButtonColor = false
 	confirm.Font = Enum.Font.GothamBold
-	confirm.Text = "Confirm"
-	confirm.TextColor3 = Color3.fromRGB(255, 255, 255)
-	confirm.TextSize = 15
-	confirm.TextStrokeColor3 = Color3.fromRGB(0, 0, 0)
-	confirm.TextStrokeTransparency = 0.3
+	confirm.Text styling. = "Confirm"
+	confirm.Text styling.Color3 = Color3.fromRGB(255, 255, 255)
+	confirm.Text styling.Size = 15
+	confirm.Text styling.StrokeColor3 = Color3.fromRGB(0, 0, 0)
+	confirm.Text styling.StrokeTransparency = 0.3
 	confirm.ZIndex = 12
 	confirm.Parent = card
 	confirmButton = confirm
@@ -584,7 +584,7 @@ local function buildConfirmDialog(panelFrame: Frame)
 	end)
 
 	-- Cancel button (red)
-	local cancel = Instance.new("TextButton")
+	local cancel = Instance.new("Text styling.Button")
 	cancel.Name = "CancelBtn"
 	cancel.AnchorPoint = Vector2.new(0, 0)
 	cancel.Position = UDim2.new(0.5, 6, 1, -48)
@@ -594,11 +594,11 @@ local function buildConfirmDialog(panelFrame: Frame)
 	cancel.BorderSizePixel = 0
 	cancel.AutoButtonColor = false
 	cancel.Font = Enum.Font.GothamBold
-	cancel.Text = "Cancel"
-	cancel.TextColor3 = Color3.fromRGB(255, 255, 255)
-	cancel.TextSize = 15
-	cancel.TextStrokeColor3 = Color3.fromRGB(0, 0, 0)
-	cancel.TextStrokeTransparency = 0.3
+	cancel.Text styling. = "Cancel"
+	cancel.Text styling.Color3 = Color3.fromRGB(255, 255, 255)
+	cancel.Text styling.Size = 15
+	cancel.Text styling.StrokeColor3 = Color3.fromRGB(0, 0, 0)
+	cancel.Text styling.StrokeTransparency = 0.3
 	cancel.ZIndex = 12
 	cancel.Parent = card
 	cancelButton = cancel
@@ -688,23 +688,23 @@ local function buildUi()
 	local y = PANEL_PADDING
 
 	-- Header row: title on the left, close button on the right
-	local title = Instance.new("TextLabel")
+	local title = Instance.new("Text styling.Label")
 	title.Name = "Header"
 	title.Position = UDim2.new(0, PANEL_PADDING, 0, y)
 	title.Size = UDim2.new(1, -PANEL_PADDING - 50, 0, HEADER_HEIGHT)
 	title.BackgroundTransparency = 1
 	title.Font = Enum.Font.GothamBlack
-	title.TextColor3 = COLOR.TextPrimary
-	title.TextSize = 18
-	title.TextStrokeColor3 = Color3.fromRGB(0, 0, 0)
-	title.TextStrokeTransparency = 0.3
-	title.TextXAlignment = Enum.TextXAlignment.Left
-	title.TextYAlignment = Enum.TextYAlignment.Center
+	title.Text styling.Color3 = COLOR.TextPrimary
+	title.Text styling.Size = 18
+	title.Text styling.StrokeColor3 = Color3.fromRGB(0, 0, 0)
+	title.Text styling.StrokeTransparency = 0.3
+	title.Text styling.XAlignment = Enum.TextXAlignment.Left
+	title.Text styling.YAlignment = Enum.TextYAlignment.Center
 	title.Parent = panelFrame
 	titleLabel = title
 
 	-- Close button
-	local close = Instance.new("TextButton")
+	local close = Instance.new("Text styling.Button")
 	close.Name = "Close"
 	close.AnchorPoint = Vector2.new(1, 0)
 	close.Position = UDim2.new(1, -PANEL_PADDING, 0, y)
@@ -714,11 +714,11 @@ local function buildUi()
 	close.BorderSizePixel = 0
 	close.AutoButtonColor = true
 	close.Font = Enum.Font.GothamBold
-	close.Text = "X"
-	close.TextColor3 = Color3.fromRGB(255, 255, 255)
-	close.TextSize = 16
-	close.TextStrokeColor3 = Color3.fromRGB(0, 0, 0)
-	close.TextStrokeTransparency = 0.3
+	close.Text styling. = "X"
+	close.Text styling.Color3 = Color3.fromRGB(255, 255, 255)
+	close.Text styling.Size = 16
+	close.Text styling.StrokeColor3 = Color3.fromRGB(0, 0, 0)
+	close.Text styling.StrokeTransparency = 0.3
 	close.Parent = panelFrame
 	local closeCorner = Instance.new("UICorner")
 	closeCorner.CornerRadius = UDim.new(0, 8)
@@ -759,17 +759,17 @@ local function buildUi()
 	resPadding.PaddingRight = UDim.new(0, 10)
 	resPadding.Parent = resourcesContainer
 
-	local resources = Instance.new("TextLabel")
-	resources.Name = "ResourcesText"
+	local resources = Instance.new("Text styling.Label")
+	resources.Name = "ResourcesText styling."
 	resources.Size = UDim2.fromScale(1, 1)
 	resources.BackgroundTransparency = 1
 	resources.Font = Enum.Font.GothamBold
-	resources.TextColor3 = Color3.fromRGB(200, 200, 215)
-	resources.TextSize = 14
-	resources.TextStrokeColor3 = Color3.fromRGB(0, 0, 0)
-	resources.TextStrokeTransparency = 0.4
-	resources.TextXAlignment = Enum.TextXAlignment.Left
-	resources.TextYAlignment = Enum.TextYAlignment.Center
+	resources.Text styling.Color3 = Color3.fromRGB(200, 200, 215)
+	resources.Text styling.Size = 14
+	resources.Text styling.StrokeColor3 = Color3.fromRGB(0, 0, 0)
+	resources.Text styling.StrokeTransparency = 0.4
+	resources.Text styling.XAlignment = Enum.TextXAlignment.Left
+	resources.Text styling.YAlignment = Enum.TextYAlignment.Center
 	resources.Parent = resourcesContainer
 	resourcesLabel = resources
 
@@ -809,7 +809,7 @@ local function buildUi()
 
 	for order, recipe in ipairs(orderedRecipes()) do
 		-- Each recipe is a solid card with name + cost sections
-		local card = Instance.new("TextButton")
+		local card = Instance.new("Text styling.Button")
 		card.Name = recipe.Id
 		card.LayoutOrder = order
 		card.Size = UDim2.new(1, 0, 0, ROW_HEIGHT)
@@ -817,7 +817,7 @@ local function buildUi()
 		card.BackgroundTransparency = 0
 		card.BorderSizePixel = 0
 		card.AutoButtonColor = false
-		card.Text = ""
+		card.Text styling. = ""
 		card.Selectable = true
 		card.Parent = recipeList
 
@@ -832,52 +832,52 @@ local function buildUi()
 		cardStroke.Parent = card
 
 		-- Recipe name (top line, bold)
-		local nameLabel = Instance.new("TextLabel")
+		local nameLabel = Instance.new("Text styling.Label")
 		nameLabel.Name = "RecipeName"
 		nameLabel.Position = UDim2.new(0, 12, 0, 6)
 		nameLabel.Size = UDim2.new(1, -24, 0, 22)
 		nameLabel.BackgroundTransparency = 1
 		nameLabel.Font = Enum.Font.GothamBold
-		nameLabel.TextColor3 = COLOR.TextPrimary
-		nameLabel.TextSize = 15
-		nameLabel.TextStrokeColor3 = Color3.fromRGB(0, 0, 0)
-		nameLabel.TextStrokeTransparency = 0.3
-		nameLabel.TextXAlignment = Enum.TextXAlignment.Left
-		nameLabel.TextYAlignment = Enum.TextYAlignment.Center
-		nameLabel.Text = recipe.DisplayName
+		nameLabel.Text styling.Color3 = COLOR.TextPrimary
+		nameLabel.Text styling.Size = 15
+		nameLabel.Text styling.StrokeColor3 = Color3.fromRGB(0, 0, 0)
+		nameLabel.Text styling.StrokeTransparency = 0.3
+		nameLabel.Text styling.XAlignment = Enum.TextXAlignment.Left
+		nameLabel.Text styling.YAlignment = Enum.TextYAlignment.Center
+		nameLabel.Text styling. = recipe.DisplayName
 		nameLabel.Parent = card
 
 		-- Cost line (below name, smaller, muted)
-		local costLabel = Instance.new("TextLabel")
+		local costLabel = Instance.new("Text styling.Label")
 		costLabel.Name = "RecipeCost"
 		costLabel.Position = UDim2.new(0, 12, 0, 30)
 		costLabel.Size = UDim2.new(1, -24, 0, 18)
 		costLabel.BackgroundTransparency = 1
 		costLabel.Font = Enum.Font.GothamBold
-		costLabel.TextColor3 = COLOR.TextMuted
-		costLabel.TextSize = 13
-		costLabel.TextStrokeColor3 = Color3.fromRGB(0, 0, 0)
-		costLabel.TextStrokeTransparency = 0.4
-		costLabel.TextXAlignment = Enum.TextXAlignment.Left
-		costLabel.TextYAlignment = Enum.TextYAlignment.Center
-		costLabel.Text = "Cost: " .. formatCost(recipe.Cost)
+		costLabel.Text styling.Color3 = COLOR.TextMuted
+		costLabel.Text styling.Size = 13
+		costLabel.Text styling.StrokeColor3 = Color3.fromRGB(0, 0, 0)
+		costLabel.Text styling.StrokeTransparency = 0.4
+		costLabel.Text styling.XAlignment = Enum.TextXAlignment.Left
+		costLabel.Text styling.YAlignment = Enum.TextYAlignment.Center
+		costLabel.Text styling. = "Cost: " .. formatCost(recipe.Cost)
 		costLabel.Parent = card
 
 		-- Status label (right side, for tier/cap info)
-		local statusLabel = Instance.new("TextLabel")
+		local statusLabel = Instance.new("Text styling.Label")
 		statusLabel.Name = "RecipeStatus"
 		statusLabel.AnchorPoint = Vector2.new(1, 0.5)
 		statusLabel.Position = UDim2.new(1, -12, 0.5, 0)
 		statusLabel.Size = UDim2.new(0, 100, 0, 20)
 		statusLabel.BackgroundTransparency = 1
 		statusLabel.Font = Enum.Font.GothamBold
-		statusLabel.TextColor3 = COLOR.StatusAmber
-		statusLabel.TextSize = 13
-		statusLabel.TextStrokeColor3 = Color3.fromRGB(0, 0, 0)
-		statusLabel.TextStrokeTransparency = 0.3
-		statusLabel.TextXAlignment = Enum.TextXAlignment.Right
-		statusLabel.TextYAlignment = Enum.TextYAlignment.Center
-		statusLabel.Text = ""
+		statusLabel.Text styling.Color3 = COLOR.StatusAmber
+		statusLabel.Text styling.Size = 13
+		statusLabel.Text styling.StrokeColor3 = Color3.fromRGB(0, 0, 0)
+		statusLabel.Text styling.StrokeTransparency = 0.3
+		statusLabel.Text styling.XAlignment = Enum.TextXAlignment.Right
+		statusLabel.Text styling.YAlignment = Enum.TextYAlignment.Center
+		statusLabel.Text styling. = ""
 		statusLabel.Parent = card
 
 		-- Hover effect: lighten card background on mouse enter
