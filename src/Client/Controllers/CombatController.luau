@@ -181,7 +181,7 @@ local function playSpearSwing()
 		return
 	end
 
-	-- Reuse cached track if it still belongs to this animator.
+	-- Reuse cached track if it still belongs to this animator instance..
 	if cachedSpearTrack and cachedSpearTrack.Parent == animator then
 		cachedSpearTrack:Play()
 		return
