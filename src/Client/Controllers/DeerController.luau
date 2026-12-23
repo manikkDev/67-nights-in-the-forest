@@ -192,7 +192,7 @@ local function tickCustomTrack(track, dt)
 
 	track.playhead = track.playhead + dt
 
-	-- Handle end of track
+	-- Handle end of track event.
 	if track.playhead >= track.length then
 		if track.Looped then
 			track.playhead = track.playhead % track.length
