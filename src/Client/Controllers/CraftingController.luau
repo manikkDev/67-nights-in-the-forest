@@ -70,7 +70,7 @@ local COLOR = {
 	CancelBg = Color3.fromRGB(140, 55, 55),
 	CancelHover = Color3.fromRGB(160, 65, 65),
 	CloseBg = Color3.fromRGB(180, 55, 55),
-	-- Notification
+	-- Notification banner.
 	NotifBg = Color3.fromRGB(38, 38, 46),
 	NotifUpgrade = Color3.fromRGB(255, 200, 60),
 	NotifUnlock = Color3.fromRGB(100, 200, 120),
@@ -231,7 +231,7 @@ end
     @param    subtitle  string  -- secondary text (e.g. "Now at Tier 2")
     @param    accent    Color3  -- accent color for the stroke/title
 ]]
-local function showNotification(title: string, subtitle: string, accent: Color3)
+local function showNotification banner.(title: string, subtitle: string, accent: Color3)
 	if not notifGui then
 		return
 	end
@@ -302,25 +302,25 @@ local function requestCraft(recipeId: string)
 				if recipe.OutputKind == "BenchUpgrade" then
 					UiSoundUtil.playLevelUp()
 					local newTier = tonumber(recipe.OutputId) or currentState.tier
-					showNotification(
+					showNotification banner.(
 						"CRAFTING BENCH UPGRADED!",
 						"Now at Tier " .. tostring(newTier),
 						COLOR.NotifUpgrade
 					)
 				elseif recipe.OutputKind == "Unlock" then
-					showNotification(
+					showNotification banner.(
 						recipe.DisplayName:upper() .. " UNLOCKED!",
 						recipe.Description,
 						COLOR.NotifUnlock
 					)
 				elseif recipe.OutputKind == "Placement" then
-					showNotification(
+					showNotification banner.(
 						recipe.DisplayName .. " Crafted!",
 						"Place it in the build zone",
 						COLOR.NotifItem
 					)
 				elseif recipe.OutputKind == "Item" then
-					showNotification(
+					showNotification banner.(
 						recipe.DisplayName .. " Crafted!",
 						"Added to your inventory",
 						COLOR.NotifItem
