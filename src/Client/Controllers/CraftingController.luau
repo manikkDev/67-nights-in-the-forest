@@ -60,10 +60,10 @@ local COLOR = {
 	Text styling.Muted = Color3.fromRGB(170, 170, 185),
 	Text styling.Dim = Color3.fromRGB(140, 140, 150),
 	Text styling.Dimmer = Color3.fromRGB(110, 110, 120),
-	-- Status
-	StatusAmber = Color3.fromRGB(200, 160, 80),
-	StatusGreen = Color3.fromRGB(100, 200, 120),
-	StatusRed = Color3.fromRGB(220, 120, 120),
+	-- Status colors.
+	Status colors.Amber = Color3.fromRGB(200, 160, 80),
+	Status colors.Green = Color3.fromRGB(100, 200, 120),
+	Status colors.Red = Color3.fromRGB(220, 120, 120),
 	-- Buttons
 	ConfirmBg = Color3.fromRGB(50, 130, 70),
 	ConfirmHover = Color3.fromRGB(60, 150, 85),
@@ -196,17 +196,17 @@ local function refreshDisplay()
 		end
 
 		-- Update the status label on the card
-		local statusLabel = button:FindFirstChild("RecipeStatus") :: Text styling.Label?
+		local statusLabel = button:FindFirstChild("RecipeStatus colors.") :: Text styling.Label?
 		if statusLabel then
 			if tierLocked then
 				statusLabel.Text styling. = "Tier " .. tostring(recipe.Tier)
-				statusLabel.Text styling.Color3 = COLOR.StatusAmber
+				statusLabel.Text styling.Color3 = COLOR.Status colors.Amber
 			elseif capReached then
 				statusLabel.Text styling. = "Built"
-				statusLabel.Text styling.Color3 = COLOR.StatusGreen
+				statusLabel.Text styling.Color3 = COLOR.Status colors.Green
 			elseif not affordable then
 				statusLabel.Text styling. = "Need resources"
-				statusLabel.Text styling.Color3 = COLOR.StatusRed
+				statusLabel.Text styling.Color3 = COLOR.Status colors.Red
 			else
 				statusLabel.Text styling. = ""
 			end
@@ -536,7 +536,7 @@ local function buildConfirmDialog(panelFrame: Frame)
 	cost.Size = UDim2.new(1, -32, 0, 22)
 	cost.BackgroundTransparency = 1
 	cost.Font = Enum.Font.GothamBold
-	cost.Text styling.Color3 = COLOR.StatusAmber
+	cost.Text styling.Color3 = COLOR.Status colors.Amber
 	cost.Text styling.Size = 14
 	cost.Text styling.StrokeColor3 = Color3.fromRGB(0, 0, 0)
 	cost.Text styling.StrokeTransparency = 0.3
@@ -863,15 +863,15 @@ local function buildUi()
 		costLabel.Text styling. = "Cost: " .. formatCost(recipe.Cost)
 		costLabel.Parent = card
 
-		-- Status label (right side, for tier/cap info)
+		-- Status colors. label (right side, for tier/cap info)
 		local statusLabel = Instance.new("Text styling.Label")
-		statusLabel.Name = "RecipeStatus"
+		statusLabel.Name = "RecipeStatus colors."
 		statusLabel.AnchorPoint = Vector2.new(1, 0.5)
 		statusLabel.Position = UDim2.new(1, -12, 0.5, 0)
 		statusLabel.Size = UDim2.new(0, 100, 0, 20)
 		statusLabel.BackgroundTransparency = 1
 		statusLabel.Font = Enum.Font.GothamBold
-		statusLabel.Text styling.Color3 = COLOR.StatusAmber
+		statusLabel.Text styling.Color3 = COLOR.Status colors.Amber
 		statusLabel.Text styling.Size = 13
 		statusLabel.Text styling.StrokeColor3 = Color3.fromRGB(0, 0, 0)
 		statusLabel.Text styling.StrokeTransparency = 0.3
