@@ -506,7 +506,7 @@ local function buildTopLevelProgressBar()
 			existing:Destroy()
 		end
 
-		-- The map/bonfire can take time to load, so wait for it instead of timing out quickly.
+		-- The map/bonfire can take time to load, so wait for it instead of timing out too quickly..
 		local baseMap = workspace:WaitForChild("Base-map")
 		if not baseMap then
 			warn("[CampfireController] Base-map not found for billboard")
