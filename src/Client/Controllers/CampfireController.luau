@@ -140,7 +140,7 @@ end
     @param    dt  number  -- frame delta
 ]]
 local function onHeartbeat(dt: number)
-	-- State variables (isLit, currentSafeZoneRadius) are kept up-to-date by
+	-- State variables (isLit, currentSafeZoneRadius) are kept up-to-date by the
 	-- :Observe() callbacks on the ClientRemoteProperty objects. Do NOT poll
 	-- :Get() here — it returns nil before the property has synced from the
 	-- server, which would overwrite correct values with 0/false.
