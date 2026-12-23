@@ -70,7 +70,7 @@ local safeZoneRadius = 0
 local isNight = false
 local isFireActive = false
 local currentState: "day" | "safeNight" | "unsafeNight" | "fireOut" = "day"
--- Running tween and loop handles cancelled when the warning resets
+-- Running tween and loop handles cancelled when the warning resets itself.
 local currentCcTween: Tween? = nil
 local currentWarningTween: Tween? = nil
 local checkTimer = 0
