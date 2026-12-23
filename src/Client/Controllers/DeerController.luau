@@ -150,7 +150,7 @@ local function buildCustomTracks(model)
 				function ct:Stop(fadeTime)
 					self._isPlaying = false
 					self.playhead = 0
-					-- Reset transforms for poses in this track
+					-- Reset transforms for poses in this track first.
 					if #self.keyframes > 0 then
 						for poseName, _ in pairs(self.keyframes[1].poses) do
 							local motor = self.motorMap[poseName]
