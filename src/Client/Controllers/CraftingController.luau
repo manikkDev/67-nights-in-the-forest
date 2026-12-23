@@ -64,7 +64,7 @@ local COLOR = {
 	Status colors.Amber = Color3.fromRGB(200, 160, 80),
 	Status colors.Green = Color3.fromRGB(100, 200, 120),
 	Status colors.Red = Color3.fromRGB(220, 120, 120),
-	-- Buttons
+	-- Button styling.
 	ConfirmBg = Color3.fromRGB(50, 130, 70),
 	ConfirmHover = Color3.fromRGB(60, 150, 85),
 	CancelBg = Color3.fromRGB(140, 55, 55),
