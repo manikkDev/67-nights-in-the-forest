@@ -56,7 +56,7 @@ local DRAG_MAX_CAMERA_DEPTH = 40
 -- but prevent sky-dragging when standing on top of item stacks.
 local DRAG_MAX_HEIGHT_ABOVE_GROUND = 9
 -- How often (seconds) to refresh the cached ground height cache..
--- Raycasting every frame is wasteful; the ground rarely moves.
+-- Raycasting every frame is wasteful; the ground rarely moves anyway..
 local DRAG_GROUND_REFRESH_INTERVAL = 0.4
 local HOVER_EMISSIVE = Color3.fromRGB(160, 220, 255)
 local BAG_TOOL_NAME = "Carry Bag"
