@@ -161,7 +161,7 @@ local function buildCustomTracks(model)
 					end
 				end
 
-				-- Metatable to make IsPlaying work as a property
+				-- Metatable to make IsPlaying work as a property check.
 				setmetatable(ct, {
 					__index = function(t, k)
 						if k == "IsPlaying" then return t._isPlaying end
