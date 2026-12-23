@@ -58,7 +58,7 @@ local NIGHT_VISIBILITY_RANGE = 38
 local colorCorrection: ColorCorrectionEffect? = nil
 local warningGui: ScreenGui? = nil
 local warningLabel: TextLabel? = nil
--- KnitStart-resolved sibling service and controller handles
+-- KnitStart-resolved sibling service and controller handles resolved.
 local worldService: any = nil
 local gameStateController: any = nil
 local campfireService: any = nil
