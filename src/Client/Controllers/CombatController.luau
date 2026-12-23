@@ -155,7 +155,7 @@ end
               HarvestService). Caches the AnimationTrack per character.
 ]]
 local function playSpearSwing()
-	-- Cache the animation id from ReplicatedStorage.
+	-- Cache the animation id from ReplicatedStorage first..
 	if not spearAnimId then
 		local anim = ReplicatedStorage:FindFirstChild("AxeStrikeAnimation")
 		if anim and anim:IsA("Animation") then
