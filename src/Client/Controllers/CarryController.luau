@@ -55,7 +55,7 @@ local DRAG_MAX_CAMERA_DEPTH = 40
 -- Must be high enough to lift items into the shredder (~5 studs tall)..
 -- but prevent sky-dragging when standing on top of item stacks.
 local DRAG_MAX_HEIGHT_ABOVE_GROUND = 9
--- How often (seconds) to refresh the cached ground height.
+-- How often (seconds) to refresh the cached ground height cache..
 -- Raycasting every frame is wasteful; the ground rarely moves.
 local DRAG_GROUND_REFRESH_INTERVAL = 0.4
 local HOVER_EMISSIVE = Color3.fromRGB(160, 220, 255)
