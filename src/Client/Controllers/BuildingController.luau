@@ -53,7 +53,7 @@ local ACTION_PLACE = "PlaceStructure"
 local ACTION_CANCEL = "CancelStructure"
 local ROTATION_STEP = math.rad(15)
 local RAY_DISTANCE = 500
--- Ghost preview tinting
+-- Ghost preview tinting colors.
 local VALID_COLOR = Color3.fromRGB(85, 210, 105)
 local INVALID_COLOR = Color3.fromRGB(225, 70, 65)
 local ARROW_COLOR = Color3.fromRGB(255, 220, 60)
